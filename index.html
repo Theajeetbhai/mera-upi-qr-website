@@ -1,0 +1,922 @@
+<!doctype html>
+<html lang="hi" data-theme="sunehra">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="data:,">
+<title>Mera QR Website — Sab QR Banao</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="data:application/javascript;base64,LyoqCiAqIE1pbmlmaWVkIGJ5IGpzRGVsaXZyIHVzaW5nIFRlcnNlciB2NS4zNy4wLgogKiBPcmlnaW5hbCBmaWxlOiAvbnBtL3FyY29kZS1nZW5lcmF0b3JAMS40LjQvcXJjb2RlLmpzCiAqCiAqIERvIE5PVCB1c2UgU1JJIHdpdGggZHluYW1pY2FsbHkgZ2VuZXJhdGVkIGZpbGVzISBNb3JlIGluZm9ybWF0aW9uOiBodHRwczovL3d3dy5qc2RlbGl2ci5jb20vdXNpbmctc3JpLXdpdGgtZHluYW1pYy1maWxlcwogKi8KdmFyIHFyY29kZT1mdW5jdGlvbigpe3ZhciB0PWZ1bmN0aW9uKHQscil7dmFyIGU9dCxuPWdbcl0sbz1udWxsLGk9MCxhPW51bGwsdT1bXSxmPXt9LGM9ZnVuY3Rpb24odCxyKXtvPWZ1bmN0aW9uKHQpe2Zvcih2YXIgcj1uZXcgQXJyYXkodCksZT0wO2U8dDtlKz0xKXtyW2VdPW5ldyBBcnJheSh0KTtmb3IodmFyIG49MDtuPHQ7bis9MSlyW2VdW25dPW51bGx9cmV0dXJuIHJ9KGk9NCplKzE3KSxsKDAsMCksbChpLTcsMCksbCgwLGktNykscygpLGgoKSxkKHQsciksZT49NyYmdih0KSxudWxsPT1hJiYoYT1wKGUsbix1KSksdyhhLHIpfSxsPWZ1bmN0aW9uKHQscil7Zm9yKHZhciBlPS0xO2U8PTc7ZSs9MSlpZighKHQrZTw9LTF8fGk8PXQrZSkpZm9yKHZhciBuPS0xO248PTc7bis9MSlyK248PS0xfHxpPD1yK258fChvW3QrZV1bcituXT0wPD1lJiZlPD02JiYoMD09bnx8Nj09bil8fDA8PW4mJm48PTYmJigwPT1lfHw2PT1lKXx8Mjw9ZSYmZTw9NCYmMjw9biYmbjw9NCl9LGg9ZnVuY3Rpb24oKXtmb3IodmFyIHQ9ODt0PGktODt0Kz0xKW51bGw9PW9bdF1bNl0mJihvW3RdWzZdPXQlMj09MCk7Zm9yKHZhciByPTg7cjxpLTg7cis9MSludWxsPT1vWzZdW3JdJiYob1s2XVtyXT1yJTI9PTApfSxzPWZ1bmN0aW9uKCl7Zm9yKHZhciB0PUIuZ2V0UGF0dGVyblBvc2l0aW9uKGUpLHI9MDtyPHQubGVuZ3RoO3IrPTEpZm9yKHZhciBuPTA7bjx0Lmxlbmd0aDtuKz0xKXt2YXIgaT10W3JdLGE9dFtuXTtpZihudWxsPT1vW2ldW2FdKWZvcih2YXIgdT0tMjt1PD0yO3UrPTEpZm9yKHZhciBmPS0yO2Y8PTI7Zis9MSlvW2krdV1bYStmXT0tMj09dXx8Mj09dXx8LTI9PWZ8fDI9PWZ8fDA9PXUmJjA9PWZ9fSx2PWZ1bmN0aW9uKHQpe2Zvcih2YXIgcj1CLmdldEJDSFR5cGVOdW1iZXIoZSksbj0wO248MTg7bis9MSl7dmFyIGE9IXQmJjE9PShyPj5uJjEpO29bTWF0aC5mbG9vcihuLzMpXVtuJTMraS04LTNdPWF9Zm9yKG49MDtuPDE4O24rPTEpe2E9IXQmJjE9PShyPj5uJjEpO29bbiUzK2ktOC0zXVtNYXRoLmZsb29yKG4vMyldPWF9fSxkPWZ1bmN0aW9uKHQscil7Zm9yKHZhciBlPW48PDN8cixhPUIuZ2V0QkNIVHlwZUluZm8oZSksdT0wO3U8MTU7dSs9MSl7dmFyIGY9IXQmJjE9PShhPj51JjEpO3U8Nj9vW3VdWzhdPWY6dTw4P29bdSsxXVs4XT1mOm9baS0xNSt1XVs4XT1mfWZvcih1PTA7dTwxNTt1Kz0xKXtmPSF0JiYxPT0oYT4+dSYxKTt1PDg/b1s4XVtpLXUtMV09Zjp1PDk/b1s4XVsxNS11LTErMV09ZjpvWzhdWzE1LXUtMV09Zn1vW2ktOF1bOF09IXR9LHc9ZnVuY3Rpb24odCxyKXtmb3IodmFyIGU9LTEsbj1pLTEsYT03LHU9MCxmPUIuZ2V0TWFza0Z1bmN0aW9uKHIpLGM9aS0xO2M+MDtjLT0yKWZvcig2PT1jJiYoYy09MSk7Oyl7Zm9yKHZhciBnPTA7ZzwyO2crPTEpaWYobnVsbD09b1tuXVtjLWddKXt2YXIgbD0hMTt1PHQubGVuZ3RoJiYobD0xPT0odFt1XT4+PmEmMSkpLGYobixjLWcpJiYobD0hbCksb1tuXVtjLWddPWwsLTE9PShhLT0xKSYmKHUrPTEsYT03KX1pZigobis9ZSk8MHx8aTw9bil7bi09ZSxlPS1lO2JyZWFrfX19LHA9ZnVuY3Rpb24odCxyLGUpe2Zvcih2YXIgbj1BLmdldFJTQmxvY2tzKHQsciksbz1iKCksaT0wO2k8ZS5sZW5ndGg7aSs9MSl7dmFyIGE9ZVtpXTtvLnB1dChhLmdldE1vZGUoKSw0KSxvLnB1dChhLmdldExlbmd0aCgpLEIuZ2V0TGVuZ3RoSW5CaXRzKGEuZ2V0TW9kZSgpLHQpKSxhLndyaXRlKG8pfXZhciB1PTA7Zm9yKGk9MDtpPG4ubGVuZ3RoO2krPTEpdSs9bltpXS5kYXRhQ291bnQ7aWYoby5nZXRMZW5ndGhJbkJpdHMoKT44KnUpdGhyb3ciY29kZSBsZW5ndGggb3ZlcmZsb3cuICgiK28uZ2V0TGVuZ3RoSW5CaXRzKCkrIj4iKzgqdSsiKSI7Zm9yKG8uZ2V0TGVuZ3RoSW5CaXRzKCkrNDw9OCp1JiZvLnB1dCgwLDQpO28uZ2V0TGVuZ3RoSW5CaXRzKCklOCE9MDspby5wdXRCaXQoITEpO2Zvcig7IShvLmdldExlbmd0aEluQml0cygpPj04KnV8fChvLnB1dCgyMzYsOCksby5nZXRMZW5ndGhJbkJpdHMoKT49OCp1KSk7KW8ucHV0KDE3LDgpO3JldHVybiBmdW5jdGlvbih0LHIpe2Zvcih2YXIgZT0wLG49MCxvPTAsaT1uZXcgQXJyYXkoci5sZW5ndGgpLGE9bmV3IEFycmF5KHIubGVuZ3RoKSx1PTA7dTxyLmxlbmd0aDt1Kz0xKXt2YXIgZj1yW3VdLmRhdGFDb3VudCxjPXJbdV0udG90YWxDb3VudC1mO249TWF0aC5tYXgobixmKSxvPU1hdGgubWF4KG8sYyksaVt1XT1uZXcgQXJyYXkoZik7Zm9yKHZhciBnPTA7ZzxpW3VdLmxlbmd0aDtnKz0xKWlbdV1bZ109MjU1JnQuZ2V0QnVmZmVyKClbZytlXTtlKz1mO3ZhciBsPUIuZ2V0RXJyb3JDb3JyZWN0UG9seW5vbWlhbChjKSxoPWsoaVt1XSxsLmdldExlbmd0aCgpLTEpLm1vZChsKTtmb3IoYVt1XT1uZXcgQXJyYXkobC5nZXRMZW5ndGgoKS0xKSxnPTA7ZzxhW3VdLmxlbmd0aDtnKz0xKXt2YXIgcz1nK2guZ2V0TGVuZ3RoKCktYVt1XS5sZW5ndGg7YVt1XVtnXT1zPj0wP2guZ2V0QXQocyk6MH19dmFyIHY9MDtmb3IoZz0wO2c8ci5sZW5ndGg7Zys9MSl2Kz1yW2ddLnRvdGFsQ291bnQ7dmFyIGQ9bmV3IEFycmF5KHYpLHc9MDtmb3IoZz0wO2c8bjtnKz0xKWZvcih1PTA7dTxyLmxlbmd0aDt1Kz0xKWc8aVt1XS5sZW5ndGgmJihkW3ddPWlbdV1bZ10sdys9MSk7Zm9yKGc9MDtnPG87Zys9MSlmb3IodT0wO3U8ci5sZW5ndGg7dSs9MSlnPGFbdV0ubGVuZ3RoJiYoZFt3XT1hW3VdW2ddLHcrPTEpO3JldHVybiBkfShvLG4pfTtmLmFkZERhdGE9ZnVuY3Rpb24odCxyKXt2YXIgZT1udWxsO3N3aXRjaChyPXJ8fCJCeXRlIil7Y2FzZSJOdW1lcmljIjplPU0odCk7YnJlYWs7Y2FzZSJBbHBoYW51bWVyaWMiOmU9eCh0KTticmVhaztjYXNlIkJ5dGUiOmU9bSh0KTticmVhaztjYXNlIkthbmppIjplPUwodCk7YnJlYWs7ZGVmYXVsdDp0aHJvdyJtb2RlOiIrcn11LnB1c2goZSksYT1udWxsfSxmLmlzRGFyaz1mdW5jdGlvbih0LHIpe2lmKHQ8MHx8aTw9dHx8cjwwfHxpPD1yKXRocm93IHQrIiwiK3I7cmV0dXJuIG9bdF1bcl19LGYuZ2V0TW9kdWxlQ291bnQ9ZnVuY3Rpb24oKXtyZXR1cm4gaX0sZi5tYWtlPWZ1bmN0aW9uKCl7aWYoZTwxKXtmb3IodmFyIHQ9MTt0PDQwO3QrKyl7Zm9yKHZhciByPUEuZ2V0UlNCbG9ja3ModCxuKSxvPWIoKSxpPTA7aTx1Lmxlbmd0aDtpKyspe3ZhciBhPXVbaV07by5wdXQoYS5nZXRNb2RlKCksNCksby5wdXQoYS5nZXRMZW5ndGgoKSxCLmdldExlbmd0aEluQml0cyhhLmdldE1vZGUoKSx0KSksYS53cml0ZShvKX12YXIgZz0wO2ZvcihpPTA7aTxyLmxlbmd0aDtpKyspZys9cltpXS5kYXRhQ291bnQ7aWYoby5nZXRMZW5ndGhJbkJpdHMoKTw9OCpnKWJyZWFrfWU9dH1jKCExLGZ1bmN0aW9uKCl7Zm9yKHZhciB0PTAscj0wLGU9MDtlPDg7ZSs9MSl7YyghMCxlKTt2YXIgbj1CLmdldExvc3RQb2ludChmKTsoMD09ZXx8dD5uKSYmKHQ9bixyPWUpfXJldHVybiByfSgpKX0sZi5jcmVhdGVUYWJsZVRhZz1mdW5jdGlvbih0LHIpe3Q9dHx8Mjt2YXIgZT0iIjtlKz0nPHRhYmxlIHN0eWxlPSInLGUrPSIgYm9yZGVyLXdpZHRoOiAwcHg7IGJvcmRlci1zdHlsZTogbm9uZTsiLGUrPSIgYm9yZGVyLWNvbGxhcHNlOiBjb2xsYXBzZTsiLGUrPSIgcGFkZGluZzogMHB4OyBtYXJnaW46ICIrKHI9dm9pZCAwPT09cj80KnQ6cikrInB4OyIsZSs9JyI+JyxlKz0iPHRib2R5PiI7Zm9yKHZhciBuPTA7bjxmLmdldE1vZHVsZUNvdW50KCk7bis9MSl7ZSs9Ijx0cj4iO2Zvcih2YXIgbz0wO288Zi5nZXRNb2R1bGVDb3VudCgpO28rPTEpZSs9Jzx0ZCBzdHlsZT0iJyxlKz0iIGJvcmRlci13aWR0aDogMHB4OyBib3JkZXItc3R5bGU6IG5vbmU7IixlKz0iIGJvcmRlci1jb2xsYXBzZTogY29sbGFwc2U7IixlKz0iIHBhZGRpbmc6IDBweDsgbWFyZ2luOiAwcHg7IixlKz0iIHdpZHRoOiAiK3QrInB4OyIsZSs9IiBoZWlnaHQ6ICIrdCsicHg7IixlKz0iIGJhY2tncm91bmQtY29sb3I6ICIsZSs9Zi5pc0RhcmsobixvKT8iIzAwMDAwMCI6IiNmZmZmZmYiLGUrPSI7IixlKz0nIi8+JztlKz0iPC90cj4ifXJldHVybiBlKz0iPC90Ym9keT4iLGUrPSI8L3RhYmxlPiJ9LGYuY3JlYXRlU3ZnVGFnPWZ1bmN0aW9uKHQscixlLG4pe3ZhciBvPXt9OyJvYmplY3QiPT10eXBlb2YgYXJndW1lbnRzWzBdJiYodD0obz1hcmd1bWVudHNbMF0pLmNlbGxTaXplLHI9by5tYXJnaW4sZT1vLmFsdCxuPW8udGl0bGUpLHQ9dHx8MixyPXZvaWQgMD09PXI/NCp0OnIsKGU9InN0cmluZyI9PXR5cGVvZiBlP3t0ZXh0OmV9OmV8fHt9KS50ZXh0PWUudGV4dHx8bnVsbCxlLmlkPWUudGV4dD9lLmlkfHwicXJjb2RlLWRlc2NyaXB0aW9uIjpudWxsLChuPSJzdHJpbmciPT10eXBlb2Ygbj97dGV4dDpufTpufHx7fSkudGV4dD1uLnRleHR8fG51bGwsbi5pZD1uLnRleHQ/bi5pZHx8InFyY29kZS10aXRsZSI6bnVsbDt2YXIgaSxhLHUsYyxnPWYuZ2V0TW9kdWxlQ291bnQoKSp0KzIqcixsPSIiO2ZvcihjPSJsIit0KyIsMCAwLCIrdCsiIC0iK3QrIiwwIDAsLSIrdCsieiAiLGwrPSc8c3ZnIHZlcnNpb249IjEuMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIicsbCs9by5zY2FsYWJsZT8iIjonIHdpZHRoPSInK2crJ3B4IiBoZWlnaHQ9IicrZysncHgiJyxsKz0nIHZpZXdCb3g9IjAgMCAnK2crIiAiK2crJyIgJyxsKz0nIHByZXNlcnZlQXNwZWN0UmF0aW89InhNaW5ZTWluIG1lZXQiJyxsKz1uLnRleHR8fGUudGV4dD8nIHJvbGU9ImltZyIgYXJpYS1sYWJlbGxlZGJ5PSInK3koW24uaWQsZS5pZF0uam9pbigiICIpLnRyaW0oKSkrJyInOiIiLGwrPSI+IixsKz1uLnRleHQ/Jzx0aXRsZSBpZD0iJyt5KG4uaWQpKyciPicreShuLnRleHQpKyI8L3RpdGxlPiI6IiIsbCs9ZS50ZXh0Pyc8ZGVzY3JpcHRpb24gaWQ9IicreShlLmlkKSsnIj4nK3koZS50ZXh0KSsiPC9kZXNjcmlwdGlvbj4iOiIiLGwrPSc8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ3aGl0ZSIgY3g9IjAiIGN5PSIwIi8+JyxsKz0nPHBhdGggZD0iJyxhPTA7YTxmLmdldE1vZHVsZUNvdW50KCk7YSs9MSlmb3IodT1hKnQrcixpPTA7aTxmLmdldE1vZHVsZUNvdW50KCk7aSs9MSlmLmlzRGFyayhhLGkpJiYobCs9Ik0iKyhpKnQrcikrIiwiK3UrYyk7cmV0dXJuIGwrPSciIHN0cm9rZT0idHJhbnNwYXJlbnQiIGZpbGw9ImJsYWNrIi8+JyxsKz0iPC9zdmc+In0sZi5jcmVhdGVEYXRhVVJMPWZ1bmN0aW9uKHQscil7dD10fHwyLHI9dm9pZCAwPT09cj80KnQ6cjt2YXIgZT1mLmdldE1vZHVsZUNvdW50KCkqdCsyKnIsbj1yLG89ZS1yO3JldHVybiBJKGUsZSwoZnVuY3Rpb24ocixlKXtpZihuPD1yJiZyPG8mJm48PWUmJmU8byl7dmFyIGk9TWF0aC5mbG9vcigoci1uKS90KSxhPU1hdGguZmxvb3IoKGUtbikvdCk7cmV0dXJuIGYuaXNEYXJrKGEsaSk/MDoxfXJldHVybiAxfSkpfSxmLmNyZWF0ZUltZ1RhZz1mdW5jdGlvbih0LHIsZSl7dD10fHwyLHI9dm9pZCAwPT09cj80KnQ6cjt2YXIgbj1mLmdldE1vZHVsZUNvdW50KCkqdCsyKnIsbz0iIjtyZXR1cm4gbys9IjxpbWciLG8rPScgc3JjPSInLG8rPWYuY3JlYXRlRGF0YVVSTCh0LHIpLG8rPSciJyxvKz0nIHdpZHRoPSInLG8rPW4sbys9JyInLG8rPScgaGVpZ2h0PSInLG8rPW4sbys9JyInLGUmJihvKz0nIGFsdD0iJyxvKz15KGUpLG8rPSciJyksbys9Ii8+In07dmFyIHk9ZnVuY3Rpb24odCl7Zm9yKHZhciByPSIiLGU9MDtlPHQubGVuZ3RoO2UrPTEpe3ZhciBuPXQuY2hhckF0KGUpO3N3aXRjaChuKXtjYXNlIjwiOnIrPSImbHQ7IjticmVhaztjYXNlIj4iOnIrPSImZ3Q7IjticmVhaztjYXNlIiYiOnIrPSImYW1wOyI7YnJlYWs7Y2FzZSciJzpyKz0iJnF1b3Q7IjticmVhaztkZWZhdWx0OnIrPW59fXJldHVybiByfTtyZXR1cm4gZi5jcmVhdGVBU0NJST1mdW5jdGlvbih0LHIpe2lmKCh0PXR8fDEpPDIpcmV0dXJuIGZ1bmN0aW9uKHQpe3Q9dm9pZCAwPT09dD8yOnQ7dmFyIHIsZSxuLG8saSxhPTEqZi5nZXRNb2R1bGVDb3VudCgpKzIqdCx1PXQsYz1hLXQsZz17IuKWiOKWiCI6IuKWiCIsIuKWiCAiOiLiloAiLCIg4paIIjoi4paEIiwiICAiOiIgIn0sbD17IuKWiOKWiCI6IuKWgCIsIuKWiCAiOiLiloAiLCIg4paIIjoiICIsIiAgIjoiICJ9LGg9IiI7Zm9yKHI9MDtyPGE7cis9Mil7Zm9yKG49TWF0aC5mbG9vcigoci11KS8xKSxvPU1hdGguZmxvb3IoKHIrMS11KS8xKSxlPTA7ZTxhO2UrPTEpaT0i4paIIix1PD1lJiZlPGMmJnU8PXImJnI8YyYmZi5pc0RhcmsobixNYXRoLmZsb29yKChlLXUpLzEpKSYmKGk9IiAiKSx1PD1lJiZlPGMmJnU8PXIrMSYmcisxPGMmJmYuaXNEYXJrKG8sTWF0aC5mbG9vcigoZS11KS8xKSk/aSs9IiAiOmkrPSLilogiLGgrPXQ8MSYmcisxPj1jP2xbaV06Z1tpXTtoKz0iXG4ifXJldHVybiBhJTImJnQ+MD9oLnN1YnN0cmluZygwLGgubGVuZ3RoLWEtMSkrQXJyYXkoYSsxKS5qb2luKCLiloAiKTpoLnN1YnN0cmluZygwLGgubGVuZ3RoLTEpfShyKTt0LT0xLHI9dm9pZCAwPT09cj8yKnQ6cjt2YXIgZSxuLG8saSxhPWYuZ2V0TW9kdWxlQ291bnQoKSp0KzIqcix1PXIsYz1hLXIsZz1BcnJheSh0KzEpLmpvaW4oIuKWiOKWiCIpLGw9QXJyYXkodCsxKS5qb2luKCIgICIpLGg9IiIscz0iIjtmb3IoZT0wO2U8YTtlKz0xKXtmb3Iobz1NYXRoLmZsb29yKChlLXUpL3QpLHM9IiIsbj0wO248YTtuKz0xKWk9MSx1PD1uJiZuPGMmJnU8PWUmJmU8YyYmZi5pc0RhcmsobyxNYXRoLmZsb29yKChuLXUpL3QpKSYmKGk9MCkscys9aT9nOmw7Zm9yKG89MDtvPHQ7bys9MSloKz1zKyJcbiJ9cmV0dXJuIGguc3Vic3RyaW5nKDAsaC5sZW5ndGgtMSl9LGYucmVuZGVyVG8yZENvbnRleHQ9ZnVuY3Rpb24odCxyKXtyPXJ8fDI7Zm9yKHZhciBlPWYuZ2V0TW9kdWxlQ291bnQoKSxuPTA7bjxlO24rKylmb3IodmFyIG89MDtvPGU7bysrKXQuZmlsbFN0eWxlPWYuaXNEYXJrKG4sbyk/ImJsYWNrIjoid2hpdGUiLHQuZmlsbFJlY3QobipyLG8qcixyLHIpfSxmfTt0LnN0cmluZ1RvQnl0ZXM9KHQuc3RyaW5nVG9CeXRlc0Z1bmNzPXtkZWZhdWx0OmZ1bmN0aW9uKHQpe2Zvcih2YXIgcj1bXSxlPTA7ZTx0Lmxlbmd0aDtlKz0xKXt2YXIgbj10LmNoYXJDb2RlQXQoZSk7ci5wdXNoKDI1NSZuKX1yZXR1cm4gcn19KS5kZWZhdWx0LHQuY3JlYXRlU3RyaW5nVG9CeXRlcz1mdW5jdGlvbih0LHIpe3ZhciBlPWZ1bmN0aW9uKCl7Zm9yKHZhciBlPVModCksbj1mdW5jdGlvbigpe3ZhciB0PWUucmVhZCgpO2lmKC0xPT10KXRocm93ImVvZiI7cmV0dXJuIHR9LG89MCxpPXt9Ozspe3ZhciBhPWUucmVhZCgpO2lmKC0xPT1hKWJyZWFrO3ZhciB1PW4oKSxmPW4oKTw8OHxuKCk7aVtTdHJpbmcuZnJvbUNoYXJDb2RlKGE8PDh8dSldPWYsbys9MX1pZihvIT1yKXRocm93IG8rIiAhPSAiK3I7cmV0dXJuIGl9KCksbj0iPyIuY2hhckNvZGVBdCgwKTtyZXR1cm4gZnVuY3Rpb24odCl7Zm9yKHZhciByPVtdLG89MDtvPHQubGVuZ3RoO28rPTEpe3ZhciBpPXQuY2hhckNvZGVBdChvKTtpZihpPDEyOClyLnB1c2goaSk7ZWxzZXt2YXIgYT1lW3QuY2hhckF0KG8pXTsibnVtYmVyIj09dHlwZW9mIGE/KDI1NSZhKT09YT9yLnB1c2goYSk6KHIucHVzaChhPj4+OCksci5wdXNoKDI1NSZhKSk6ci5wdXNoKG4pfX1yZXR1cm4gcn19O3ZhciByLGUsbixvLGksYT0xLHU9MixmPTQsYz04LGc9e0w6MSxNOjAsUTozLEg6Mn0sbD0wLGg9MSxzPTIsdj0zLGQ9NCx3PTUscD02LHk9NyxCPShyPVtbXSxbNiwxOF0sWzYsMjJdLFs2LDI2XSxbNiwzMF0sWzYsMzRdLFs2LDIyLDM4XSxbNiwyNCw0Ml0sWzYsMjYsNDZdLFs2LDI4LDUwXSxbNiwzMCw1NF0sWzYsMzIsNThdLFs2LDM0LDYyXSxbNiwyNiw0Niw2Nl0sWzYsMjYsNDgsNzBdLFs2LDI2LDUwLDc0XSxbNiwzMCw1NCw3OF0sWzYsMzAsNTYsODJdLFs2LDMwLDU4LDg2XSxbNiwzNCw2Miw5MF0sWzYsMjgsNTAsNzIsOTRdLFs2LDI2LDUwLDc0LDk4XSxbNiwzMCw1NCw3OCwxMDJdLFs2LDI4LDU0LDgwLDEwNl0sWzYsMzIsNTgsODQsMTEwXSxbNiwzMCw1OCw4NiwxMTRdLFs2LDM0LDYyLDkwLDExOF0sWzYsMjYsNTAsNzQsOTgsMTIyXSxbNiwzMCw1NCw3OCwxMDIsMTI2XSxbNiwyNiw1Miw3OCwxMDQsMTMwXSxbNiwzMCw1Niw4MiwxMDgsMTM0XSxbNiwzNCw2MCw4NiwxMTIsMTM4XSxbNiwzMCw1OCw4NiwxMTQsMTQyXSxbNiwzNCw2Miw5MCwxMTgsMTQ2XSxbNiwzMCw1NCw3OCwxMDIsMTI2LDE1MF0sWzYsMjQsNTAsNzYsMTAyLDEyOCwxNTRdLFs2LDI4LDU0LDgwLDEwNiwxMzIsMTU4XSxbNiwzMiw1OCw4NCwxMTAsMTM2LDE2Ml0sWzYsMjYsNTQsODIsMTEwLDEzOCwxNjZdLFs2LDMwLDU4LDg2LDExNCwxNDIsMTcwXV0sZT0xMzM1LG49Nzk3MyxpPWZ1bmN0aW9uKHQpe2Zvcih2YXIgcj0wOzAhPXQ7KXIrPTEsdD4+Pj0xO3JldHVybiByfSwobz17fSkuZ2V0QkNIVHlwZUluZm89ZnVuY3Rpb24odCl7Zm9yKHZhciByPXQ8PDEwO2kociktaShlKT49MDspcl49ZTw8aShyKS1pKGUpO3JldHVybiAyMTUyMl4odDw8MTB8cil9LG8uZ2V0QkNIVHlwZU51bWJlcj1mdW5jdGlvbih0KXtmb3IodmFyIHI9dDw8MTI7aShyKS1pKG4pPj0wOylyXj1uPDxpKHIpLWkobik7cmV0dXJuIHQ8PDEyfHJ9LG8uZ2V0UGF0dGVyblBvc2l0aW9uPWZ1bmN0aW9uKHQpe3JldHVybiByW3QtMV19LG8uZ2V0TWFza0Z1bmN0aW9uPWZ1bmN0aW9uKHQpe3N3aXRjaCh0KXtjYXNlIGw6cmV0dXJuIGZ1bmN0aW9uKHQscil7cmV0dXJuKHQrciklMj09MH07Y2FzZSBoOnJldHVybiBmdW5jdGlvbih0LHIpe3JldHVybiB0JTI9PTB9O2Nhc2UgczpyZXR1cm4gZnVuY3Rpb24odCxyKXtyZXR1cm4gciUzPT0wfTtjYXNlIHY6cmV0dXJuIGZ1bmN0aW9uKHQscil7cmV0dXJuKHQrciklMz09MH07Y2FzZSBkOnJldHVybiBmdW5jdGlvbih0LHIpe3JldHVybihNYXRoLmZsb29yKHQvMikrTWF0aC5mbG9vcihyLzMpKSUyPT0wfTtjYXNlIHc6cmV0dXJuIGZ1bmN0aW9uKHQscil7cmV0dXJuIHQqciUyK3QqciUzPT0wfTtjYXNlIHA6cmV0dXJuIGZ1bmN0aW9uKHQscil7cmV0dXJuKHQqciUyK3QqciUzKSUyPT0wfTtjYXNlIHk6cmV0dXJuIGZ1bmN0aW9uKHQscil7cmV0dXJuKHQqciUzKyh0K3IpJTIpJTI9PTB9O2RlZmF1bHQ6dGhyb3ciYmFkIG1hc2tQYXR0ZXJuOiIrdH19LG8uZ2V0RXJyb3JDb3JyZWN0UG9seW5vbWlhbD1mdW5jdGlvbih0KXtmb3IodmFyIHI9ayhbMV0sMCksZT0wO2U8dDtlKz0xKXI9ci5tdWx0aXBseShrKFsxLEMuZ2V4cChlKV0sMCkpO3JldHVybiByfSxvLmdldExlbmd0aEluQml0cz1mdW5jdGlvbih0LHIpe2lmKDE8PXImJnI8MTApc3dpdGNoKHQpe2Nhc2UgYTpyZXR1cm4gMTA7Y2FzZSB1OnJldHVybiA5O2Nhc2UgZjpjYXNlIGM6cmV0dXJuIDg7ZGVmYXVsdDp0aHJvdyJtb2RlOiIrdH1lbHNlIGlmKHI8Mjcpc3dpdGNoKHQpe2Nhc2UgYTpyZXR1cm4gMTI7Y2FzZSB1OnJldHVybiAxMTtjYXNlIGY6cmV0dXJuIDE2O2Nhc2UgYzpyZXR1cm4gMTA7ZGVmYXVsdDp0aHJvdyJtb2RlOiIrdH1lbHNle2lmKCEocjw0MSkpdGhyb3cidHlwZToiK3I7c3dpdGNoKHQpe2Nhc2UgYTpyZXR1cm4gMTQ7Y2FzZSB1OnJldHVybiAxMztjYXNlIGY6cmV0dXJuIDE2O2Nhc2UgYzpyZXR1cm4gMTI7ZGVmYXVsdDp0aHJvdyJtb2RlOiIrdH19fSxvLmdldExvc3RQb2ludD1mdW5jdGlvbih0KXtmb3IodmFyIHI9dC5nZXRNb2R1bGVDb3VudCgpLGU9MCxuPTA7bjxyO24rPTEpZm9yKHZhciBvPTA7bzxyO28rPTEpe2Zvcih2YXIgaT0wLGE9dC5pc0RhcmsobixvKSx1PS0xO3U8PTE7dSs9MSlpZighKG4rdTwwfHxyPD1uK3UpKWZvcih2YXIgZj0tMTtmPD0xO2YrPTEpbytmPDB8fHI8PW8rZnx8MD09dSYmMD09Znx8YT09dC5pc0Rhcmsobit1LG8rZikmJihpKz0xKTtpPjUmJihlKz0zK2ktNSl9Zm9yKG49MDtuPHItMTtuKz0xKWZvcihvPTA7bzxyLTE7bys9MSl7dmFyIGM9MDt0LmlzRGFyayhuLG8pJiYoYys9MSksdC5pc0RhcmsobisxLG8pJiYoYys9MSksdC5pc0RhcmsobixvKzEpJiYoYys9MSksdC5pc0RhcmsobisxLG8rMSkmJihjKz0xKSwwIT1jJiY0IT1jfHwoZSs9Myl9Zm9yKG49MDtuPHI7bis9MSlmb3Iobz0wO288ci02O28rPTEpdC5pc0RhcmsobixvKSYmIXQuaXNEYXJrKG4sbysxKSYmdC5pc0RhcmsobixvKzIpJiZ0LmlzRGFyayhuLG8rMykmJnQuaXNEYXJrKG4sbys0KSYmIXQuaXNEYXJrKG4sbys1KSYmdC5pc0RhcmsobixvKzYpJiYoZSs9NDApO2ZvcihvPTA7bzxyO28rPTEpZm9yKG49MDtuPHItNjtuKz0xKXQuaXNEYXJrKG4sbykmJiF0LmlzRGFyayhuKzEsbykmJnQuaXNEYXJrKG4rMixvKSYmdC5pc0RhcmsobiszLG8pJiZ0LmlzRGFyayhuKzQsbykmJiF0LmlzRGFyayhuKzUsbykmJnQuaXNEYXJrKG4rNixvKSYmKGUrPTQwKTt2YXIgZz0wO2ZvcihvPTA7bzxyO28rPTEpZm9yKG49MDtuPHI7bis9MSl0LmlzRGFyayhuLG8pJiYoZys9MSk7cmV0dXJuIGUrPU1hdGguYWJzKDEwMCpnL3Ivci01MCkvNSoxMH0sbyksQz1mdW5jdGlvbigpe2Zvcih2YXIgdD1uZXcgQXJyYXkoMjU2KSxyPW5ldyBBcnJheSgyNTYpLGU9MDtlPDg7ZSs9MSl0W2VdPTE8PGU7Zm9yKGU9ODtlPDI1NjtlKz0xKXRbZV09dFtlLTRdXnRbZS01XV50W2UtNl1edFtlLThdO2ZvcihlPTA7ZTwyNTU7ZSs9MSlyW3RbZV1dPWU7dmFyIG49e2dsb2c6ZnVuY3Rpb24odCl7aWYodDwxKXRocm93Imdsb2coIit0KyIpIjtyZXR1cm4gclt0XX0sZ2V4cDpmdW5jdGlvbihyKXtmb3IoO3I8MDspcis9MjU1O2Zvcig7cj49MjU2OylyLT0yNTU7cmV0dXJuIHRbcl19fTtyZXR1cm4gbn0oKTtmdW5jdGlvbiBrKHQscil7aWYodm9pZCAwPT09dC5sZW5ndGgpdGhyb3cgdC5sZW5ndGgrIi8iK3I7dmFyIGU9ZnVuY3Rpb24oKXtmb3IodmFyIGU9MDtlPHQubGVuZ3RoJiYwPT10W2VdOyllKz0xO2Zvcih2YXIgbj1uZXcgQXJyYXkodC5sZW5ndGgtZStyKSxvPTA7bzx0Lmxlbmd0aC1lO28rPTEpbltvXT10W28rZV07cmV0dXJuIG59KCksbj17Z2V0QXQ6ZnVuY3Rpb24odCl7cmV0dXJuIGVbdF19LGdldExlbmd0aDpmdW5jdGlvbigpe3JldHVybiBlLmxlbmd0aH0sbXVsdGlwbHk6ZnVuY3Rpb24odCl7Zm9yKHZhciByPW5ldyBBcnJheShuLmdldExlbmd0aCgpK3QuZ2V0TGVuZ3RoKCktMSksZT0wO2U8bi5nZXRMZW5ndGgoKTtlKz0xKWZvcih2YXIgbz0wO288dC5nZXRMZW5ndGgoKTtvKz0xKXJbZStvXV49Qy5nZXhwKEMuZ2xvZyhuLmdldEF0KGUpKStDLmdsb2codC5nZXRBdChvKSkpO3JldHVybiBrKHIsMCl9LG1vZDpmdW5jdGlvbih0KXtpZihuLmdldExlbmd0aCgpLXQuZ2V0TGVuZ3RoKCk8MClyZXR1cm4gbjtmb3IodmFyIHI9Qy5nbG9nKG4uZ2V0QXQoMCkpLUMuZ2xvZyh0LmdldEF0KDApKSxlPW5ldyBBcnJheShuLmdldExlbmd0aCgpKSxvPTA7bzxuLmdldExlbmd0aCgpO28rPTEpZVtvXT1uLmdldEF0KG8pO2ZvcihvPTA7bzx0LmdldExlbmd0aCgpO28rPTEpZVtvXV49Qy5nZXhwKEMuZ2xvZyh0LmdldEF0KG8pKStyKTtyZXR1cm4gayhlLDApLm1vZCh0KX19O3JldHVybiBufXZhciBBPWZ1bmN0aW9uKCl7dmFyIHQ9W1sxLDI2LDE5XSxbMSwyNiwxNl0sWzEsMjYsMTNdLFsxLDI2LDldLFsxLDQ0LDM0XSxbMSw0NCwyOF0sWzEsNDQsMjJdLFsxLDQ0LDE2XSxbMSw3MCw1NV0sWzEsNzAsNDRdLFsyLDM1LDE3XSxbMiwzNSwxM10sWzEsMTAwLDgwXSxbMiw1MCwzMl0sWzIsNTAsMjRdLFs0LDI1LDldLFsxLDEzNCwxMDhdLFsyLDY3LDQzXSxbMiwzMywxNSwyLDM0LDE2XSxbMiwzMywxMSwyLDM0LDEyXSxbMiw4Niw2OF0sWzQsNDMsMjddLFs0LDQzLDE5XSxbNCw0MywxNV0sWzIsOTgsNzhdLFs0LDQ5LDMxXSxbMiwzMiwxNCw0LDMzLDE1XSxbNCwzOSwxMywxLDQwLDE0XSxbMiwxMjEsOTddLFsyLDYwLDM4LDIsNjEsMzldLFs0LDQwLDE4LDIsNDEsMTldLFs0LDQwLDE0LDIsNDEsMTVdLFsyLDE0NiwxMTZdLFszLDU4LDM2LDIsNTksMzddLFs0LDM2LDE2LDQsMzcsMTddLFs0LDM2LDEyLDQsMzcsMTNdLFsyLDg2LDY4LDIsODcsNjldLFs0LDY5LDQzLDEsNzAsNDRdLFs2LDQzLDE5LDIsNDQsMjBdLFs2LDQzLDE1LDIsNDQsMTZdLFs0LDEwMSw4MV0sWzEsODAsNTAsNCw4MSw1MV0sWzQsNTAsMjIsNCw1MSwyM10sWzMsMzYsMTIsOCwzNywxM10sWzIsMTE2LDkyLDIsMTE3LDkzXSxbNiw1OCwzNiwyLDU5LDM3XSxbNCw0NiwyMCw2LDQ3LDIxXSxbNyw0MiwxNCw0LDQzLDE1XSxbNCwxMzMsMTA3XSxbOCw1OSwzNywxLDYwLDM4XSxbOCw0NCwyMCw0LDQ1LDIxXSxbMTIsMzMsMTEsNCwzNCwxMl0sWzMsMTQ1LDExNSwxLDE0NiwxMTZdLFs0LDY0LDQwLDUsNjUsNDFdLFsxMSwzNiwxNiw1LDM3LDE3XSxbMTEsMzYsMTIsNSwzNywxM10sWzUsMTA5LDg3LDEsMTEwLDg4XSxbNSw2NSw0MSw1LDY2LDQyXSxbNSw1NCwyNCw3LDU1LDI1XSxbMTEsMzYsMTIsNywzNywxM10sWzUsMTIyLDk4LDEsMTIzLDk5XSxbNyw3Myw0NSwzLDc0LDQ2XSxbMTUsNDMsMTksMiw0NCwyMF0sWzMsNDUsMTUsMTMsNDYsMTZdLFsxLDEzNSwxMDcsNSwxMzYsMTA4XSxbMTAsNzQsNDYsMSw3NSw0N10sWzEsNTAsMjIsMTUsNTEsMjNdLFsyLDQyLDE0LDE3LDQzLDE1XSxbNSwxNTAsMTIwLDEsMTUxLDEyMV0sWzksNjksNDMsNCw3MCw0NF0sWzE3LDUwLDIyLDEsNTEsMjNdLFsyLDQyLDE0LDE5LDQzLDE1XSxbMywxNDEsMTEzLDQsMTQyLDExNF0sWzMsNzAsNDQsMTEsNzEsNDVdLFsxNyw0NywyMSw0LDQ4LDIyXSxbOSwzOSwxMywxNiw0MCwxNF0sWzMsMTM1LDEwNyw1LDEzNiwxMDhdLFszLDY3LDQxLDEzLDY4LDQyXSxbMTUsNTQsMjQsNSw1NSwyNV0sWzE1LDQzLDE1LDEwLDQ0LDE2XSxbNCwxNDQsMTE2LDQsMTQ1LDExN10sWzE3LDY4LDQyXSxbMTcsNTAsMjIsNiw1MSwyM10sWzE5LDQ2LDE2LDYsNDcsMTddLFsyLDEzOSwxMTEsNywxNDAsMTEyXSxbMTcsNzQsNDZdLFs3LDU0LDI0LDE2LDU1LDI1XSxbMzQsMzcsMTNdLFs0LDE1MSwxMjEsNSwxNTIsMTIyXSxbNCw3NSw0NywxNCw3Niw0OF0sWzExLDU0LDI0LDE0LDU1LDI1XSxbMTYsNDUsMTUsMTQsNDYsMTZdLFs2LDE0NywxMTcsNCwxNDgsMTE4XSxbNiw3Myw0NSwxNCw3NCw0Nl0sWzExLDU0LDI0LDE2LDU1LDI1XSxbMzAsNDYsMTYsMiw0NywxN10sWzgsMTMyLDEwNiw0LDEzMywxMDddLFs4LDc1LDQ3LDEzLDc2LDQ4XSxbNyw1NCwyNCwyMiw1NSwyNV0sWzIyLDQ1LDE1LDEzLDQ2LDE2XSxbMTAsMTQyLDExNCwyLDE0MywxMTVdLFsxOSw3NCw0Niw0LDc1LDQ3XSxbMjgsNTAsMjIsNiw1MSwyM10sWzMzLDQ2LDE2LDQsNDcsMTddLFs4LDE1MiwxMjIsNCwxNTMsMTIzXSxbMjIsNzMsNDUsMyw3NCw0Nl0sWzgsNTMsMjMsMjYsNTQsMjRdLFsxMiw0NSwxNSwyOCw0NiwxNl0sWzMsMTQ3LDExNywxMCwxNDgsMTE4XSxbMyw3Myw0NSwyMyw3NCw0Nl0sWzQsNTQsMjQsMzEsNTUsMjVdLFsxMSw0NSwxNSwzMSw0NiwxNl0sWzcsMTQ2LDExNiw3LDE0NywxMTddLFsyMSw3Myw0NSw3LDc0LDQ2XSxbMSw1MywyMywzNyw1NCwyNF0sWzE5LDQ1LDE1LDI2LDQ2LDE2XSxbNSwxNDUsMTE1LDEwLDE0NiwxMTZdLFsxOSw3NSw0NywxMCw3Niw0OF0sWzE1LDU0LDI0LDI1LDU1LDI1XSxbMjMsNDUsMTUsMjUsNDYsMTZdLFsxMywxNDUsMTE1LDMsMTQ2LDExNl0sWzIsNzQsNDYsMjksNzUsNDddLFs0Miw1NCwyNCwxLDU1LDI1XSxbMjMsNDUsMTUsMjgsNDYsMTZdLFsxNywxNDUsMTE1XSxbMTAsNzQsNDYsMjMsNzUsNDddLFsxMCw1NCwyNCwzNSw1NSwyNV0sWzE5LDQ1LDE1LDM1LDQ2LDE2XSxbMTcsMTQ1LDExNSwxLDE0NiwxMTZdLFsxNCw3NCw0NiwyMSw3NSw0N10sWzI5LDU0LDI0LDE5LDU1LDI1XSxbMTEsNDUsMTUsNDYsNDYsMTZdLFsxMywxNDUsMTE1LDYsMTQ2LDExNl0sWzE0LDc0LDQ2LDIzLDc1LDQ3XSxbNDQsNTQsMjQsNyw1NSwyNV0sWzU5LDQ2LDE2LDEsNDcsMTddLFsxMiwxNTEsMTIxLDcsMTUyLDEyMl0sWzEyLDc1LDQ3LDI2LDc2LDQ4XSxbMzksNTQsMjQsMTQsNTUsMjVdLFsyMiw0NSwxNSw0MSw0NiwxNl0sWzYsMTUxLDEyMSwxNCwxNTIsMTIyXSxbNiw3NSw0NywzNCw3Niw0OF0sWzQ2LDU0LDI0LDEwLDU1LDI1XSxbMiw0NSwxNSw2NCw0NiwxNl0sWzE3LDE1MiwxMjIsNCwxNTMsMTIzXSxbMjksNzQsNDYsMTQsNzUsNDddLFs0OSw1NCwyNCwxMCw1NSwyNV0sWzI0LDQ1LDE1LDQ2LDQ2LDE2XSxbNCwxNTIsMTIyLDE4LDE1MywxMjNdLFsxMyw3NCw0NiwzMiw3NSw0N10sWzQ4LDU0LDI0LDE0LDU1LDI1XSxbNDIsNDUsMTUsMzIsNDYsMTZdLFsyMCwxNDcsMTE3LDQsMTQ4LDExOF0sWzQwLDc1LDQ3LDcsNzYsNDhdLFs0Myw1NCwyNCwyMiw1NSwyNV0sWzEwLDQ1LDE1LDY3LDQ2LDE2XSxbMTksMTQ4LDExOCw2LDE0OSwxMTldLFsxOCw3NSw0NywzMSw3Niw0OF0sWzM0LDU0LDI0LDM0LDU1LDI1XSxbMjAsNDUsMTUsNjEsNDYsMTZdXSxyPWZ1bmN0aW9uKHQscil7dmFyIGU9e307cmV0dXJuIGUudG90YWxDb3VudD10LGUuZGF0YUNvdW50PXIsZX0sZT17fTtyZXR1cm4gZS5nZXRSU0Jsb2Nrcz1mdW5jdGlvbihlLG4pe3ZhciBvPWZ1bmN0aW9uKHIsZSl7c3dpdGNoKGUpe2Nhc2UgZy5MOnJldHVybiB0WzQqKHItMSkrMF07Y2FzZSBnLk06cmV0dXJuIHRbNCooci0xKSsxXTtjYXNlIGcuUTpyZXR1cm4gdFs0KihyLTEpKzJdO2Nhc2UgZy5IOnJldHVybiB0WzQqKHItMSkrM107ZGVmYXVsdDpyZXR1cm59fShlLG4pO2lmKHZvaWQgMD09PW8pdGhyb3ciYmFkIHJzIGJsb2NrIEAgdHlwZU51bWJlcjoiK2UrIi9lcnJvckNvcnJlY3Rpb25MZXZlbDoiK247Zm9yKHZhciBpPW8ubGVuZ3RoLzMsYT1bXSx1PTA7dTxpO3UrPTEpZm9yKHZhciBmPW9bMyp1KzBdLGM9b1szKnUrMV0sbD1vWzMqdSsyXSxoPTA7aDxmO2grPTEpYS5wdXNoKHIoYyxsKSk7cmV0dXJuIGF9LGV9KCksYj1mdW5jdGlvbigpe3ZhciB0PVtdLHI9MCxlPXtnZXRCdWZmZXI6ZnVuY3Rpb24oKXtyZXR1cm4gdH0sZ2V0QXQ6ZnVuY3Rpb24ocil7dmFyIGU9TWF0aC5mbG9vcihyLzgpO3JldHVybiAxPT0odFtlXT4+PjctciU4JjEpfSxwdXQ6ZnVuY3Rpb24odCxyKXtmb3IodmFyIG49MDtuPHI7bis9MSllLnB1dEJpdCgxPT0odD4+PnItbi0xJjEpKX0sZ2V0TGVuZ3RoSW5CaXRzOmZ1bmN0aW9uKCl7cmV0dXJuIHJ9LHB1dEJpdDpmdW5jdGlvbihlKXt2YXIgbj1NYXRoLmZsb29yKHIvOCk7dC5sZW5ndGg8PW4mJnQucHVzaCgwKSxlJiYodFtuXXw9MTI4Pj4+ciU4KSxyKz0xfX07cmV0dXJuIGV9LE09ZnVuY3Rpb24odCl7dmFyIHI9YSxlPXQsbj17Z2V0TW9kZTpmdW5jdGlvbigpe3JldHVybiByfSxnZXRMZW5ndGg6ZnVuY3Rpb24odCl7cmV0dXJuIGUubGVuZ3RofSx3cml0ZTpmdW5jdGlvbih0KXtmb3IodmFyIHI9ZSxuPTA7bisyPHIubGVuZ3RoOyl0LnB1dChvKHIuc3Vic3RyaW5nKG4sbiszKSksMTApLG4rPTM7bjxyLmxlbmd0aCYmKHIubGVuZ3RoLW49PTE/dC5wdXQobyhyLnN1YnN0cmluZyhuLG4rMSkpLDQpOnIubGVuZ3RoLW49PTImJnQucHV0KG8oci5zdWJzdHJpbmcobixuKzIpKSw3KSl9fSxvPWZ1bmN0aW9uKHQpe2Zvcih2YXIgcj0wLGU9MDtlPHQubGVuZ3RoO2UrPTEpcj0xMCpyK2kodC5jaGFyQXQoZSkpO3JldHVybiByfSxpPWZ1bmN0aW9uKHQpe2lmKCIwIjw9dCYmdDw9IjkiKXJldHVybiB0LmNoYXJDb2RlQXQoMCktIjAiLmNoYXJDb2RlQXQoMCk7dGhyb3ciaWxsZWdhbCBjaGFyIDoiK3R9O3JldHVybiBufSx4PWZ1bmN0aW9uKHQpe3ZhciByPXUsZT10LG49e2dldE1vZGU6ZnVuY3Rpb24oKXtyZXR1cm4gcn0sZ2V0TGVuZ3RoOmZ1bmN0aW9uKHQpe3JldHVybiBlLmxlbmd0aH0sd3JpdGU6ZnVuY3Rpb24odCl7Zm9yKHZhciByPWUsbj0wO24rMTxyLmxlbmd0aDspdC5wdXQoNDUqbyhyLmNoYXJBdChuKSkrbyhyLmNoYXJBdChuKzEpKSwxMSksbis9MjtuPHIubGVuZ3RoJiZ0LnB1dChvKHIuY2hhckF0KG4pKSw2KX19LG89ZnVuY3Rpb24odCl7aWYoIjAiPD10JiZ0PD0iOSIpcmV0dXJuIHQuY2hhckNvZGVBdCgwKS0iMCIuY2hhckNvZGVBdCgwKTtpZigiQSI8PXQmJnQ8PSJaIilyZXR1cm4gdC5jaGFyQ29kZUF0KDApLSJBIi5jaGFyQ29kZUF0KDApKzEwO3N3aXRjaCh0KXtjYXNlIiAiOnJldHVybiAzNjtjYXNlIiQiOnJldHVybiAzNztjYXNlIiUiOnJldHVybiAzODtjYXNlIioiOnJldHVybiAzOTtjYXNlIisiOnJldHVybiA0MDtjYXNlIi0iOnJldHVybiA0MTtjYXNlIi4iOnJldHVybiA0MjtjYXNlIi8iOnJldHVybiA0MztjYXNlIjoiOnJldHVybiA0NDtkZWZhdWx0OnRocm93ImlsbGVnYWwgY2hhciA6Iit0fX07cmV0dXJuIG59LG09ZnVuY3Rpb24ocil7dmFyIGU9ZixuPXQuc3RyaW5nVG9CeXRlcyhyKSxvPXtnZXRNb2RlOmZ1bmN0aW9uKCl7cmV0dXJuIGV9LGdldExlbmd0aDpmdW5jdGlvbih0KXtyZXR1cm4gbi5sZW5ndGh9LHdyaXRlOmZ1bmN0aW9uKHQpe2Zvcih2YXIgcj0wO3I8bi5sZW5ndGg7cis9MSl0LnB1dChuW3JdLDgpfX07cmV0dXJuIG99LEw9ZnVuY3Rpb24ocil7dmFyIGU9YyxuPXQuc3RyaW5nVG9CeXRlc0Z1bmNzLlNKSVM7aWYoIW4pdGhyb3cic2ppcyBub3Qgc3VwcG9ydGVkLiI7IWZ1bmN0aW9uKCl7dmFyIHQ9bigi5Y+LIik7aWYoMiE9dC5sZW5ndGh8fDM4NzI2IT0odFswXTw8OHx0WzFdKSl0aHJvdyJzamlzIG5vdCBzdXBwb3J0ZWQuIn0oKTt2YXIgbz1uKHIpLGk9e2dldE1vZGU6ZnVuY3Rpb24oKXtyZXR1cm4gZX0sZ2V0TGVuZ3RoOmZ1bmN0aW9uKHQpe3JldHVybn5+KG8ubGVuZ3RoLzIpfSx3cml0ZTpmdW5jdGlvbih0KXtmb3IodmFyIHI9byxlPTA7ZSsxPHIubGVuZ3RoOyl7dmFyIG49KDI1NSZyW2VdKTw8OHwyNTUmcltlKzFdO2lmKDMzMDg4PD1uJiZuPD00MDk1NiluLT0zMzA4ODtlbHNle2lmKCEoNTc0MDg8PW4mJm48PTYwMzUxKSl0aHJvdyJpbGxlZ2FsIGNoYXIgYXQgIisoZSsxKSsiLyIrbjtuLT00OTQ3Mn1uPTE5Mioobj4+PjgmMjU1KSsoMjU1Jm4pLHQucHV0KG4sMTMpLGUrPTJ9aWYoZTxyLmxlbmd0aCl0aHJvdyJpbGxlZ2FsIGNoYXIgYXQgIisoZSsxKX19O3JldHVybiBpfSxEPWZ1bmN0aW9uKCl7dmFyIHQ9W10scj17d3JpdGVCeXRlOmZ1bmN0aW9uKHIpe3QucHVzaCgyNTUmcil9LHdyaXRlU2hvcnQ6ZnVuY3Rpb24odCl7ci53cml0ZUJ5dGUodCksci53cml0ZUJ5dGUodD4+PjgpfSx3cml0ZUJ5dGVzOmZ1bmN0aW9uKHQsZSxuKXtlPWV8fDAsbj1ufHx0Lmxlbmd0aDtmb3IodmFyIG89MDtvPG47bys9MSlyLndyaXRlQnl0ZSh0W28rZV0pfSx3cml0ZVN0cmluZzpmdW5jdGlvbih0KXtmb3IodmFyIGU9MDtlPHQubGVuZ3RoO2UrPTEpci53cml0ZUJ5dGUodC5jaGFyQ29kZUF0KGUpKX0sdG9CeXRlQXJyYXk6ZnVuY3Rpb24oKXtyZXR1cm4gdH0sdG9TdHJpbmc6ZnVuY3Rpb24oKXt2YXIgcj0iIjtyKz0iWyI7Zm9yKHZhciBlPTA7ZTx0Lmxlbmd0aDtlKz0xKWU+MCYmKHIrPSIsIikscis9dFtlXTtyZXR1cm4gcis9Il0ifX07cmV0dXJuIHJ9LFM9ZnVuY3Rpb24odCl7dmFyIHI9dCxlPTAsbj0wLG89MCxpPXtyZWFkOmZ1bmN0aW9uKCl7Zm9yKDtvPDg7KXtpZihlPj1yLmxlbmd0aCl7aWYoMD09bylyZXR1cm4tMTt0aHJvdyJ1bmV4cGVjdGVkIGVuZCBvZiBmaWxlLi8iK299dmFyIHQ9ci5jaGFyQXQoZSk7aWYoZSs9MSwiPSI9PXQpcmV0dXJuIG89MCwtMTt0Lm1hdGNoKC9eXHMkLyl8fChuPW48PDZ8YSh0LmNoYXJDb2RlQXQoMCkpLG8rPTYpfXZhciBpPW4+Pj5vLTgmMjU1O3JldHVybiBvLT04LGl9fSxhPWZ1bmN0aW9uKHQpe2lmKDY1PD10JiZ0PD05MClyZXR1cm4gdC02NTtpZig5Nzw9dCYmdDw9MTIyKXJldHVybiB0LTk3KzI2O2lmKDQ4PD10JiZ0PD01NylyZXR1cm4gdC00OCs1MjtpZig0Mz09dClyZXR1cm4gNjI7aWYoNDc9PXQpcmV0dXJuIDYzO3Rocm93ImM6Iit0fTtyZXR1cm4gaX0sST1mdW5jdGlvbih0LHIsZSl7Zm9yKHZhciBuPWZ1bmN0aW9uKHQscil7dmFyIGU9dCxuPXIsbz1uZXcgQXJyYXkodCpyKSxpPXtzZXRQaXhlbDpmdW5jdGlvbih0LHIsbil7b1tyKmUrdF09bn0sd3JpdGU6ZnVuY3Rpb24odCl7dC53cml0ZVN0cmluZygiR0lGODdhIiksdC53cml0ZVNob3J0KGUpLHQud3JpdGVTaG9ydChuKSx0LndyaXRlQnl0ZSgxMjgpLHQud3JpdGVCeXRlKDApLHQud3JpdGVCeXRlKDApLHQud3JpdGVCeXRlKDApLHQud3JpdGVCeXRlKDApLHQud3JpdGVCeXRlKDApLHQud3JpdGVCeXRlKDI1NSksdC53cml0ZUJ5dGUoMjU1KSx0LndyaXRlQnl0ZSgyNTUpLHQud3JpdGVTdHJpbmcoIiwiKSx0LndyaXRlU2hvcnQoMCksdC53cml0ZVNob3J0KDApLHQud3JpdGVTaG9ydChlKSx0LndyaXRlU2hvcnQobiksdC53cml0ZUJ5dGUoMCk7dmFyIHI9YSgyKTt0LndyaXRlQnl0ZSgyKTtmb3IodmFyIG89MDtyLmxlbmd0aC1vPjI1NTspdC53cml0ZUJ5dGUoMjU1KSx0LndyaXRlQnl0ZXMocixvLDI1NSksbys9MjU1O3Qud3JpdGVCeXRlKHIubGVuZ3RoLW8pLHQud3JpdGVCeXRlcyhyLG8sci5sZW5ndGgtbyksdC53cml0ZUJ5dGUoMCksdC53cml0ZVN0cmluZygiOyIpfX0sYT1mdW5jdGlvbih0KXtmb3IodmFyIHI9MTw8dCxlPTErKDE8PHQpLG49dCsxLGk9dSgpLGE9MDthPHI7YSs9MSlpLmFkZChTdHJpbmcuZnJvbUNoYXJDb2RlKGEpKTtpLmFkZChTdHJpbmcuZnJvbUNoYXJDb2RlKHIpKSxpLmFkZChTdHJpbmcuZnJvbUNoYXJDb2RlKGUpKTt2YXIgZixjLGcsbD1EKCksaD0oZj1sLGM9MCxnPTAse3dyaXRlOmZ1bmN0aW9uKHQscil7aWYodD4+PnIhPTApdGhyb3cibGVuZ3RoIG92ZXIiO2Zvcig7YytyPj04OylmLndyaXRlQnl0ZSgyNTUmKHQ8PGN8ZykpLHItPTgtYyx0Pj4+PTgtYyxnPTAsYz0wO2d8PXQ8PGMsYys9cn0sZmx1c2g6ZnVuY3Rpb24oKXtjPjAmJmYud3JpdGVCeXRlKGcpfX0pO2gud3JpdGUocixuKTt2YXIgcz0wLHY9U3RyaW5nLmZyb21DaGFyQ29kZShvW3NdKTtmb3Iocys9MTtzPG8ubGVuZ3RoOyl7dmFyIGQ9U3RyaW5nLmZyb21DaGFyQ29kZShvW3NdKTtzKz0xLGkuY29udGFpbnModitkKT92Kz1kOihoLndyaXRlKGkuaW5kZXhPZih2KSxuKSxpLnNpemUoKTw0MDk1JiYoaS5zaXplKCk9PTE8PG4mJihuKz0xKSxpLmFkZCh2K2QpKSx2PWQpfXJldHVybiBoLndyaXRlKGkuaW5kZXhPZih2KSxuKSxoLndyaXRlKGUsbiksaC5mbHVzaCgpLGwudG9CeXRlQXJyYXkoKX0sdT1mdW5jdGlvbigpe3ZhciB0PXt9LHI9MCxlPXthZGQ6ZnVuY3Rpb24obil7aWYoZS5jb250YWlucyhuKSl0aHJvdyJkdXAga2V5OiIrbjt0W25dPXIscis9MX0sc2l6ZTpmdW5jdGlvbigpe3JldHVybiByfSxpbmRleE9mOmZ1bmN0aW9uKHIpe3JldHVybiB0W3JdfSxjb250YWluczpmdW5jdGlvbihyKXtyZXR1cm4gdm9pZCAwIT09dFtyXX19O3JldHVybiBlfTtyZXR1cm4gaX0odCxyKSxvPTA7bzxyO28rPTEpZm9yKHZhciBpPTA7aTx0O2krPTEpbi5zZXRQaXhlbChpLG8sZShpLG8pKTt2YXIgYT1EKCk7bi53cml0ZShhKTtmb3IodmFyIHU9ZnVuY3Rpb24oKXt2YXIgdD0wLHI9MCxlPTAsbj0iIixvPXt9LGk9ZnVuY3Rpb24odCl7bis9U3RyaW5nLmZyb21DaGFyQ29kZShhKDYzJnQpKX0sYT1mdW5jdGlvbih0KXtpZih0PDApO2Vsc2V7aWYodDwyNilyZXR1cm4gNjUrdDtpZih0PDUyKXJldHVybiB0LTI2Kzk3O2lmKHQ8NjIpcmV0dXJuIHQtNTIrNDg7aWYoNjI9PXQpcmV0dXJuIDQzO2lmKDYzPT10KXJldHVybiA0N310aHJvdyJuOiIrdH07cmV0dXJuIG8ud3JpdGVCeXRlPWZ1bmN0aW9uKG4pe2Zvcih0PXQ8PDh8MjU1Jm4scis9OCxlKz0xO3I+PTY7KWkodD4+PnItNiksci09Nn0sby5mbHVzaD1mdW5jdGlvbigpe2lmKHI+MCYmKGkodDw8Ni1yKSx0PTAscj0wKSxlJTMhPTApZm9yKHZhciBvPTMtZSUzLGE9MDthPG87YSs9MSluKz0iPSJ9LG8udG9TdHJpbmc9ZnVuY3Rpb24oKXtyZXR1cm4gbn0sb30oKSxmPWEudG9CeXRlQXJyYXkoKSxjPTA7YzxmLmxlbmd0aDtjKz0xKXUud3JpdGVCeXRlKGZbY10pO3JldHVybiB1LmZsdXNoKCksImRhdGE6aW1hZ2UvZ2lmO2Jhc2U2NCwiK3V9O3JldHVybiB0fSgpO3FyY29kZS5zdHJpbmdUb0J5dGVzRnVuY3NbIlVURi04Il09ZnVuY3Rpb24odCl7cmV0dXJuIGZ1bmN0aW9uKHQpe2Zvcih2YXIgcj1bXSxlPTA7ZTx0Lmxlbmd0aDtlKyspe3ZhciBuPXQuY2hhckNvZGVBdChlKTtuPDEyOD9yLnB1c2gobik6bjwyMDQ4P3IucHVzaCgxOTJ8bj4+NiwxMjh8NjMmbik6bjw1NTI5Nnx8bj49NTczNDQ/ci5wdXNoKDIyNHxuPj4xMiwxMjh8bj4+NiY2MywxMjh8NjMmbik6KGUrKyxuPTY1NTM2KygoMTAyMyZuKTw8MTB8MTAyMyZ0LmNoYXJDb2RlQXQoZSkpLHIucHVzaCgyNDB8bj4+MTgsMTI4fG4+PjEyJjYzLDEyOHxuPj42JjYzLDEyOHw2MyZuKSl9cmV0dXJuIHJ9KHQpfSxmdW5jdGlvbih0KXsiZnVuY3Rpb24iPT10eXBlb2YgZGVmaW5lJiZkZWZpbmUuYW1kP2RlZmluZShbXSx0KToib2JqZWN0Ij09dHlwZW9mIGV4cG9ydHMmJihtb2R1bGUuZXhwb3J0cz10KCkpfSgoZnVuY3Rpb24oKXtyZXR1cm4gcXJjb2RlfSkpOwovLyMgc291cmNlTWFwcGluZ1VSTD0vc20vMjZiNGIwZDBiMWUyODNkNmIzZWM5ODU3YWM1OTdkN2E2MGM3NmFjMTdiZTFlZjRjOTY1ZjAzMDg2ZGU0MjZiYi5tYXA="></script>
+<style>
+  *{box-sizing:border-box}
+  [hidden]{display:none!important}
+
+  /* Liquid glass themes — sirf rang badalte hain, kaam wahi rehta hai */
+  :root{
+    --radius:22px;
+    --bg:#0a0703; --text:#f7efdb; --muted:#c9b992; --faint:#96865f;
+    --accent:#e8b93e; --accent2:#f7dc8a; --accent-deep:#b8860b; --accent-ink:#f7dc8a;
+    --on-accent:#2a1d02;
+    --mesh-a:rgba(232,185,62,.34); --mesh-b:rgba(255,122,26,.20); --mesh-c:rgba(146,64,14,.28);
+    --glass:rgba(255,236,190,.07); --glass2:rgba(255,236,190,.13); --glass-solid:#171208;
+    --sheen:rgba(255,255,255,.13); --hi:rgba(255,255,255,.32);
+    --input-bg:rgba(0,0,0,.32); --line:rgba(255,225,160,.20); --ring:rgba(232,185,62,.28);
+    --shadow:rgba(0,0,0,.45);
+    --err-bg:rgba(255,90,70,.10); --err-line:rgba(255,138,122,.45); --err-text:#ffc4ba;
+  }
+  :root[data-theme="neela"]{
+    --bg:#040914; --text:#e8f2ff; --muted:#a9c2e4; --faint:#7288ab;
+    --accent:#38bdf8; --accent2:#a5e3ff; --accent-deep:#2563eb; --accent-ink:#a5e3ff;
+    --on-accent:#03263b;
+    --mesh-a:rgba(56,189,248,.32); --mesh-b:rgba(99,102,241,.30); --mesh-c:rgba(45,212,191,.18);
+    --glass:rgba(190,225,255,.08); --glass2:rgba(190,225,255,.14); --glass-solid:#0a1526;
+    --input-bg:rgba(2,8,23,.38); --line:rgba(165,220,255,.22); --ring:rgba(56,189,248,.30);
+  }
+  :root[data-theme="gulabi"]{
+    --bg:#12040f; --text:#ffeef7; --muted:#e3aecb; --faint:#a97a96;
+    --accent:#f472b6; --accent2:#fbcfe8; --accent-deep:#a855f7; --accent-ink:#fbcfe8;
+    --on-accent:#3b0a24;
+    --mesh-a:rgba(244,114,182,.32); --mesh-b:rgba(168,85,247,.30); --mesh-c:rgba(251,146,60,.16);
+    --glass:rgba(255,205,235,.08); --glass2:rgba(255,205,235,.14); --glass-solid:#1d0a1a;
+    --input-bg:rgba(20,2,16,.38); --line:rgba(251,207,232,.22); --ring:rgba(244,114,182,.30);
+  }
+  :root[data-theme="hara"]{
+    --bg:#03120c; --text:#eafff3; --muted:#a7d8bc; --faint:#6f9a80;
+    --accent:#34d399; --accent2:#a7f3d0; --accent-deep:#0d9488; --accent-ink:#a7f3d0;
+    --on-accent:#04301f;
+    --mesh-a:rgba(52,211,153,.30); --mesh-b:rgba(20,184,166,.26); --mesh-c:rgba(163,230,53,.15);
+    --glass:rgba(190,255,225,.08); --glass2:rgba(190,255,225,.14); --glass-solid:#07231a;
+    --input-bg:rgba(2,18,12,.38); --line:rgba(167,243,208,.22); --ring:rgba(52,211,153,.30);
+  }
+  :root[data-theme="safed"]{
+    --bg:#e9eef6; --text:#16202e; --muted:#4d5d72; --faint:#7c8a9d;
+    --accent:#0284c7; --accent2:#7dd3fc; --accent-deep:#6366f1; --accent-ink:#0369a1;
+    --on-accent:#04263b;
+    --mesh-a:rgba(125,211,252,.55); --mesh-b:rgba(196,181,253,.50); --mesh-c:rgba(253,224,171,.55);
+    --glass:rgba(255,255,255,.42); --glass2:rgba(255,255,255,.62); --glass-solid:#f4f7fc;
+    --sheen:rgba(255,255,255,.55); --hi:rgba(255,255,255,.9);
+    --input-bg:rgba(255,255,255,.55); --line:rgba(100,130,170,.30); --ring:rgba(14,165,233,.30);
+    --shadow:rgba(70,90,130,.28);
+    --err-bg:rgba(220,38,38,.08); --err-line:rgba(220,38,38,.35); --err-text:#991b1b;
+  }
+
+  body{
+    margin:0; font-family:'Poppins',system-ui,-apple-system,'Segoe UI',sans-serif;
+    background:
+      radial-gradient(720px 460px at 88% -8%, var(--mesh-a), transparent 62%),
+      radial-gradient(640px 520px at -12% 34%, var(--mesh-b), transparent 62%),
+      radial-gradient(700px 520px at 78% 96%, var(--mesh-c), transparent 62%),
+      var(--bg);
+    color:var(--text); min-height:100dvh; overflow-x:hidden;
+    padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
+    transition:color .3s ease;
+  }
+  button,input,select,textarea{font:inherit}
+  button{cursor:pointer}
+  .wrap{max-width:1020px;margin:0 auto;padding:26px clamp(12px,3vw,20px) 44px}
+
+  header{display:flex;align-items:center;justify-content:center;gap:clamp(14px,4vw,28px);
+    text-align:left;margin-bottom:16px}
+  header h1{
+    margin:0 0 8px;font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.15;font-weight:800;
+    background:linear-gradient(100deg,var(--accent-ink),var(--accent) 55%,var(--accent-deep));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  header p{margin:0;max-width:520px;color:var(--muted);font-size:clamp(.93rem,2.6vw,1rem);line-height:1.55}
+
+  /* Theme chuno — chhote glass pill, halke */
+  .themes{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin-bottom:18px}
+  .themes-label{font-size:.88rem;font-weight:600;color:var(--muted);margin-right:2px}
+  .themes button{
+    display:inline-flex;align-items:center;gap:7px;min-height:42px;padding:8px 14px;
+    border-radius:999px;border:1px solid var(--line);color:var(--muted);
+    background:linear-gradient(150deg,var(--glass2),var(--glass));
+    box-shadow:inset 0 1px 0 var(--hi);
+    font-weight:600;font-size:.9rem;transition:color .2s ease,border-color .2s ease}
+  .themes button .dot{width:15px;height:15px;border-radius:50%;flex:none;
+    border:1px solid rgba(255,255,255,.45);box-shadow:inset 0 1px 2px rgba(255,255,255,.7)}
+  .themes button[aria-pressed="true"]{color:var(--text);border-color:var(--accent);
+    box-shadow:inset 0 1px 0 var(--hi),0 0 0 3px var(--ring)}
+  .themes button:active{transform:scale(.97)}
+
+  /* QR scan animation (IconScout lottie style, hand-built SVG — no extra load) */
+  .qr-anim{flex:none;width:clamp(92px,24vw,128px);aspect-ratio:1}
+  .qr-anim svg{width:100%;height:100%;display:block;overflow:visible}
+  .qr-anim .frame{fill:var(--glass2);stroke:var(--line);stroke-width:1.5}
+  .qr-anim .corner{fill:none;stroke:var(--accent);stroke-width:3.5;stroke-linecap:round;
+    animation:cornerPulse 2.8s ease-in-out infinite}
+  .qr-anim .finder{fill:none;stroke:var(--accent);stroke-width:5}
+  .qr-anim .finder-dot{fill:var(--accent)}
+  .qr-anim .m{fill:var(--accent-ink);transform-box:fill-box;transform-origin:center;
+    animation:modulePop 2.8s ease-in-out infinite;animation-delay:var(--d,0s)}
+  .qr-anim .scan{fill:var(--accent);opacity:.9;animation:scanSweep 2.8s ease-in-out infinite}
+  .qr-anim .scan-glow{fill:var(--accent);opacity:.16;animation:scanSweep 2.8s ease-in-out infinite}
+  @keyframes modulePop{0%,100%{opacity:.22;transform:scale(.55)}45%,60%{opacity:1;transform:scale(1)}}
+  @keyframes scanSweep{0%,100%{transform:translateY(0)}50%{transform:translateY(84px)}}
+  @keyframes cornerPulse{0%,100%{opacity:.45}50%{opacity:1}}
+  @media(max-width:520px){
+    header{flex-direction:column;text-align:center;gap:10px}
+    header p{margin:0 auto}
+  }
+  @media(prefers-reduced-motion:reduce){
+    .qr-anim .m,.qr-anim .scan,.qr-anim .scan-glow,.qr-anim .corner{animation:none}
+    .qr-anim .m{opacity:1}
+    body,.themes button{transition:none}
+  }
+
+  .grid{display:grid;grid-template-columns:1fr;gap:18px;align-items:start}
+  @media(min-width:880px){.grid{grid-template-columns:1.05fr .95fr}.preview-col{position:sticky;top:18px}}
+
+  /* Asli liquid glass sirf badi satahon par — blur kam jagah, page smooth */
+  .card,.qr-card,.note{
+    background:
+      linear-gradient(115deg,var(--sheen),transparent 45%),
+      linear-gradient(160deg,var(--glass2),var(--glass));
+    -webkit-backdrop-filter:blur(18px) saturate(160%);
+    backdrop-filter:blur(18px) saturate(160%);
+    border:1px solid var(--line);
+    box-shadow:inset 0 1px 0 var(--hi),inset 0 -1px 0 rgba(255,255,255,.06),0 18px 40px var(--shadow);
+  }
+  @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+    .card,.qr-card,.note{background:var(--glass-solid)}
+  }
+  .card{border-radius:var(--radius);padding:clamp(16px,3.5vw,24px)}
+  .card h2{margin:0 0 12px;font-size:1.15rem;font-weight:700}
+
+  .types{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .types button{min-height:48px;padding:8px 4px;border-radius:14px;border:1px solid var(--line);
+    background:linear-gradient(150deg,var(--glass2),var(--glass));
+    box-shadow:inset 0 1px 0 var(--hi);
+    color:var(--muted);font-weight:600;font-size:.92rem;transition:color .2s ease,border-color .2s ease}
+  .types button:active{transform:scale(.97)}
+  .types button[aria-selected="true"]{
+    background:
+      linear-gradient(115deg,rgba(255,255,255,.45),transparent 50%),
+      linear-gradient(145deg,var(--accent2),var(--accent));
+    color:var(--on-accent);border-color:transparent;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.65),0 8px 20px var(--ring)}
+
+  label{display:block;font-size:.88rem;font-weight:600;margin:16px 0 6px}
+  label .opt{color:var(--muted);font-weight:400}
+  input,select,textarea{
+    width:100%;min-height:50px;padding:12px 14px;border-radius:14px;border:1px solid var(--line);
+    background:var(--input-bg);color:var(--text);font-size:1rem;outline:none;
+    box-shadow:inset 0 1px 0 var(--hi);transition:border-color .2s ease,box-shadow .2s ease}
+  select option{background:#fff;color:#111}
+  textarea{min-height:96px;resize:vertical;line-height:1.5}
+  input:focus,select:focus,textarea:focus{border-color:var(--accent);
+    box-shadow:inset 0 1px 0 var(--hi),0 0 0 3px var(--ring)}
+  input::placeholder,textarea::placeholder{color:var(--faint)}
+  .hint{font-size:.8rem;color:var(--muted);margin-top:5px;line-height:1.45}
+  .row2{display:grid;grid-template-columns:1fr;gap:0 14px}
+  @media(min-width:560px){.row2{grid-template-columns:1fr 1fr}}
+
+  .error{display:none;margin-top:16px;padding:12px 14px;border-radius:14px;font-size:.9rem;line-height:1.5;
+    background:var(--err-bg);border:1px solid var(--err-line);color:var(--err-text)}
+  .error.show{display:block}
+
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;
+    padding:12px 18px;border-radius:16px;border:1px solid var(--line);font-weight:700;font-size:.95rem;
+    background:linear-gradient(150deg,var(--glass2),var(--glass));
+    box-shadow:inset 0 1px 0 var(--hi),0 10px 24px var(--shadow);
+    color:var(--text);text-decoration:none}
+  .btn:active{transform:scale(.98)}
+  .btn svg{width:20px;height:20px;flex:none}
+  .btn:disabled{opacity:.45;cursor:not-allowed}
+  .btn-gold{width:100%;margin-top:22px;border:0;color:var(--on-accent);font-size:1.05rem;
+    background:
+      linear-gradient(115deg,rgba(255,255,255,.5),transparent 50%),
+      linear-gradient(145deg,var(--accent2),var(--accent));
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 12px 28px var(--ring)}
+
+  .qr-card{border-radius:26px;padding:22px clamp(14px,4vw,22px);text-align:center;position:relative;overflow:hidden}
+  .qr-card::before{content:"";position:absolute;inset:0 0 auto;height:4px;
+    background:linear-gradient(90deg,transparent,var(--accent),transparent)}
+  .qr-name{font-size:clamp(1.1rem,4vw,1.3rem);font-weight:700;margin:2px 0;word-break:break-word}
+  .qr-sub{color:var(--muted);font-size:.88rem;margin:0 0 16px;word-break:break-all}
+  .qr-box{width:min(320px,82vw);aspect-ratio:1;margin:0 auto;background:#fff;border-radius:18px;
+    display:grid;place-items:center;padding:14px;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 14px 30px var(--shadow)}
+  .qr-box canvas{width:100%;height:100%;display:block}
+  .qr-empty{color:#6f6450;text-align:center;padding:10px}
+  .qr-empty svg{width:70px;height:70px;opacity:.55}
+  .qr-empty p{margin:10px 0 0;font-size:.92rem;line-height:1.5}
+  .qr-amount{display:none;margin:16px auto 0;width:fit-content;padding:7px 18px;border-radius:999px;
+    background:linear-gradient(150deg,var(--glass2),var(--glass));
+    box-shadow:inset 0 1px 0 var(--hi);
+    border:1px solid var(--line);color:var(--accent-ink);font-weight:700}
+  .qr-amount.show{display:block}
+  .scan-line{margin:16px 0 0;color:var(--muted);font-size:.9rem}
+  .scan-line b{color:var(--accent-ink)}
+
+  .actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+  .actions .wide{grid-column:1/-1}
+  @media(max-width:420px){.actions{grid-template-columns:1fr}}
+
+  .note{margin-top:16px;border-radius:var(--radius);padding:16px 20px}
+  .note ul{margin:0;padding-left:20px;color:var(--muted);line-height:1.7;font-size:.92rem}
+  .note b{color:var(--text)}
+
+  .toast{
+    position:fixed;left:50%;bottom:calc(22px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+    transform:translate(-50%,80px);
+    background:linear-gradient(150deg,var(--glass2),var(--glass));
+    -webkit-backdrop-filter:blur(16px) saturate(160%);
+    backdrop-filter:blur(16px) saturate(160%);
+    border:1px solid var(--accent);color:var(--accent-ink);
+    box-shadow:inset 0 1px 0 var(--hi),0 14px 32px var(--shadow);
+    padding:13px 22px;border-radius:16px;font-weight:600;font-size:.92rem;z-index:60;opacity:0;width:max-content;
+    transition:transform .25s,opacity .25s;max-width:92vw;text-align:center}
+  .toast.show{transform:translate(-50%,0);opacity:1}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="qr-anim" aria-hidden="true">
+      <svg viewBox="0 0 120 120">
+        <rect class="frame" x="6" y="6" width="108" height="108" rx="16"/>
+        <rect class="finder" x="20" y="20" width="26" height="26" rx="7"/>
+        <rect class="finder" x="74" y="20" width="26" height="26" rx="7"/>
+        <rect class="finder" x="20" y="74" width="26" height="26" rx="7"/>
+        <rect class="finder-dot" x="28" y="28" width="10" height="10" rx="3"/>
+        <rect class="finder-dot" x="82" y="28" width="10" height="10" rx="3"/>
+        <rect class="finder-dot" x="28" y="82" width="10" height="10" rx="3"/>
+        <rect class="m" style="--d:0s" x="54" y="20" width="7" height="7" rx="1.5"/>
+        <rect class="m" style="--d:.35s" x="64" y="30" width="7" height="7" rx="1.5"/>
+        <rect class="m" style="--d:.7s" x="54" y="40" width="7" height="7" rx="1.5"/>
+        <rect class="m" style="--d:1.05s" x="20" y="54" width="7" height="7" rx="1.5"/>
+        <rect class="m" style="--d:.2s" x="40" y="54" width="7" height="7" rx="1.5"/>
+        <rect class="m" style="--d:.55s" x="64" y="54" width="7" height="7" rx="1.5"/>
+        <rect class="m" style="--d:.9s" x="84" y="54" width="7" height="7" rx="1.5"/>
+        <rect class="m" style="--d:1.25s" x="94" y="44" width="7" height="7" rx="1.5"/>
+        <rect class="m" style="--d:.45s" x="30" y="64" width="7" height="7" rx="1.5"/>
+        <rect class="m" style="--d:.8s" x="54" y="64" width="7" height="7" rx="1.5"/>
+        <rect class="m" style="--d:1.15s" x="74" y="64" width="7" height="7" rx="1.5"/>
+        <rect class="m" style="--d:.15s" x="94" y="64" width="7" height="7" rx="1.5"/>
+        <rect class="m" style="--d:.6s" x="54" y="76" width="7" height="7" rx="1.5"/>
+        <rect class="m" style="--d:.95s" x="84" y="76" width="7" height="7" rx="1.5"/>
+        <rect class="m" style="--d:1.3s" x="64" y="86" width="7" height="7" rx="1.5"/>
+        <rect class="m" style="--d:.3s" x="94" y="86" width="7" height="7" rx="1.5"/>
+        <rect class="m" style="--d:.75s" x="54" y="94" width="7" height="7" rx="1.5"/>
+        <rect class="m" style="--d:1.1s" x="76" y="94" width="7" height="7" rx="1.5"/>
+        <rect class="scan-glow" x="16" y="10" width="88" height="14" rx="7"/>
+        <rect class="scan" x="16" y="16" width="88" height="3" rx="1.5"/>
+        <path class="corner" d="M12 30V17a5 5 0 0 1 5-5h13"/>
+        <path class="corner" d="M90 12h13a5 5 0 0 1 5 5v13"/>
+        <path class="corner" d="M108 90v13a5 5 0 0 1-5 5H90"/>
+        <path class="corner" d="M30 108H17a5 5 0 0 1-5-5V90"/>
+      </svg>
+    </div>
+    <div>
+      <h1>Apna QR Banao</h1>
+      <p>UPI, bank, link, WiFi, WhatsApp — koi bhi cheez dalo, QR turant ban jayega. Photo download karke kahin bhi lagao ya share karo.</p>
+    </div>
+  </header>
+
+  <div class="themes" role="group" aria-label="Theme chuno">
+    <span class="themes-label">Theme</span>
+    <button type="button" data-theme-btn="sunehra" aria-pressed="true"><span class="dot" style="background:linear-gradient(135deg,#f7dc8a,#b8860b)"></span>Sunehra</button>
+    <button type="button" data-theme-btn="neela" aria-pressed="false"><span class="dot" style="background:linear-gradient(135deg,#a5e3ff,#2563eb)"></span>Neela</button>
+    <button type="button" data-theme-btn="gulabi" aria-pressed="false"><span class="dot" style="background:linear-gradient(135deg,#fbcfe8,#a855f7)"></span>Gulabi</button>
+    <button type="button" data-theme-btn="hara" aria-pressed="false"><span class="dot" style="background:linear-gradient(135deg,#a7f3d0,#0d9488)"></span>Hara</button>
+    <button type="button" data-theme-btn="safed" aria-pressed="false"><span class="dot" style="background:linear-gradient(135deg,#ffffff,#7dd3fc)"></span>Safed</button>
+  </div>
+
+  <div class="grid">
+    <section class="card" aria-label="QR details">
+      <h2>QR kis cheez ka banana hai?</h2>
+      <div class="types" id="types" role="tablist" aria-label="QR ka type">
+        <button type="button" role="tab" data-type="upi" aria-selected="true">UPI</button>
+        <button type="button" role="tab" data-type="bank" aria-selected="false">Bank</button>
+        <button type="button" role="tab" data-type="text" aria-selected="false">Text</button>
+        <button type="button" role="tab" data-type="link" aria-selected="false">Link</button>
+        <button type="button" role="tab" data-type="wifi" aria-selected="false">WiFi</button>
+        <button type="button" role="tab" data-type="phone" aria-selected="false">Phone</button>
+        <button type="button" role="tab" data-type="whatsapp" aria-selected="false">WhatsApp</button>
+        <button type="button" role="tab" data-type="email" aria-selected="false">Email</button>
+        <button type="button" role="tab" data-type="contact" aria-selected="false">Contact</button>
+      </div>
+
+      <!-- UPI + Bank common: naam -->
+      <div data-for="upi bank">
+        <label for="name">Tumhara naam</label>
+        <input id="name" type="text" autocomplete="name" placeholder="Jaise: Ajeet Kumar" maxlength="60">
+        <div class="hint">Ye naam QR par dikhega aur payment karne wale ko bhi.</div>
+      </div>
+
+      <div data-for="upi">
+        <label for="upi">UPI ID</label>
+        <input id="upi" type="text" inputmode="email" autocomplete="off" autocapitalize="none" placeholder="Jaise: 9876543210@paytm" maxlength="80">
+        <div class="hint">Apne PhonePe / GPay / Paytm app me profile me UPI ID mil jayegi.</div>
+      </div>
+
+      <div data-for="bank" hidden>
+        <label for="bank">Bank chuno</label>
+        <select id="bank">
+          <option value="">— Bank select karo —</option>
+          <option>State Bank of India (SBI)</option>
+          <option>HDFC Bank</option>
+          <option>ICICI Bank</option>
+          <option>Punjab National Bank (PNB)</option>
+          <option>Bank of Baroda</option>
+          <option>Axis Bank</option>
+          <option>Kotak Mahindra Bank</option>
+          <option>Canara Bank</option>
+          <option>Union Bank of India</option>
+          <option>Bank of India</option>
+          <option>IDBI Bank</option>
+          <option>Yes Bank</option>
+          <option>IndusInd Bank</option>
+          <option>Federal Bank</option>
+          <option>IDFC FIRST Bank</option>
+          <option>AU Small Finance Bank</option>
+          <option>Paytm Payments Bank</option>
+          <option>Airtel Payments Bank</option>
+          <option>India Post Payments Bank</option>
+          <option>Other Bank</option>
+        </select>
+        <label for="account">Account number</label>
+        <input id="account" type="text" inputmode="numeric" autocomplete="off" placeholder="Apna bank account number" maxlength="20">
+        <label for="ifsc">IFSC code</label>
+        <input id="ifsc" type="text" autocomplete="off" autocapitalize="characters" placeholder="Jaise: SBIN0001234" maxlength="11">
+        <div class="hint">IFSC passbook, cheque ya bank app me mil jayega. 11 characters ka hota hai.</div>
+      </div>
+
+      <div class="row2" data-for="upi bank">
+        <div>
+          <label for="amount">Amount (₹) <span class="opt">— optional</span></label>
+          <input id="amount" type="number" inputmode="decimal" min="1" step="any" placeholder="Khali chhodo to payer bharega">
+        </div>
+        <div>
+          <label for="note">Note <span class="opt">— optional</span></label>
+          <input id="note" type="text" placeholder="Jaise: Payment ke liye" maxlength="60">
+        </div>
+      </div>
+
+      <div data-for="text" hidden>
+        <label for="text-input">Text likho</label>
+        <textarea id="text-input" placeholder="Jo likhoge wahi scan karne par dikhega" maxlength="700"></textarea>
+      </div>
+
+      <div data-for="link" hidden>
+        <label for="link-input">Link (website / video / page)</label>
+        <input id="link-input" type="url" inputmode="url" autocomplete="off" autocapitalize="none" placeholder="Jaise: youtube.com/@theajeetbhai1" maxlength="500">
+        <div class="hint">Scan karte hi ye link khul jayega.</div>
+      </div>
+
+      <div data-for="wifi" hidden>
+        <label for="wifi-ssid">WiFi ka naam (SSID)</label>
+        <input id="wifi-ssid" type="text" autocomplete="off" placeholder="Jaise: Ghar-WiFi" maxlength="60">
+        <label for="wifi-pass">WiFi password</label>
+        <input id="wifi-pass" type="text" autocomplete="off" placeholder="WiFi ka password" maxlength="80">
+        <label for="wifi-sec">Security</label>
+        <select id="wifi-sec">
+          <option value="WPA" selected>WPA / WPA2 (aam taur par yahi hota hai)</option>
+          <option value="WEP">WEP (purana)</option>
+          <option value="nopass">Password nahi hai (open WiFi)</option>
+        </select>
+        <div class="hint">Scan karte hi phone WiFi se jud jayega. Password QR me hota hai, isliye QR sirf apno ko do.</div>
+      </div>
+
+      <div data-for="phone" hidden>
+        <label for="phone-input">Phone number</label>
+        <input id="phone-input" type="tel" inputmode="tel" autocomplete="tel" placeholder="Jaise: 9876543210" maxlength="16">
+        <div class="hint">Scan karte hi call karne ka option aayega.</div>
+      </div>
+
+      <div data-for="whatsapp" hidden>
+        <label for="wa-number">WhatsApp number</label>
+        <input id="wa-number" type="tel" inputmode="tel" autocomplete="tel" placeholder="Jaise: 9876543210" maxlength="16">
+        <label for="wa-msg">Message <span class="opt">— optional</span></label>
+        <input id="wa-msg" type="text" placeholder="Jaise: Namaste, mujhe jaankari chahiye" maxlength="200">
+        <div class="hint">Scan karte hi WhatsApp chat khul jayegi, message pehle se likha milega.</div>
+      </div>
+
+      <div data-for="email" hidden>
+        <label for="email-addr">Email address</label>
+        <input id="email-addr" type="email" inputmode="email" autocomplete="email" autocapitalize="none" placeholder="Jaise: naam@gmail.com" maxlength="100">
+        <label for="email-subject">Subject <span class="opt">— optional</span></label>
+        <input id="email-subject" type="text" placeholder="Email ka subject" maxlength="120">
+        <label for="email-body">Message <span class="opt">— optional</span></label>
+        <textarea id="email-body" placeholder="Email me pehle se likha message" maxlength="500" style="min-height:72px"></textarea>
+        <div class="hint">Scan karte hi email likhne ki screen khul jayegi.</div>
+      </div>
+
+      <div data-for="contact" hidden>
+        <label for="c-name">Naam</label>
+        <input id="c-name" type="text" autocomplete="name" placeholder="Jaise: Ajeet Kumar" maxlength="60">
+        <label for="c-phone">Phone number</label>
+        <input id="c-phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="Jaise: 9876543210" maxlength="16">
+        <div class="row2">
+          <div>
+            <label for="c-email">Email <span class="opt">— optional</span></label>
+            <input id="c-email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" placeholder="naam@gmail.com" maxlength="100">
+          </div>
+          <div>
+            <label for="c-company">Company / kaam <span class="opt">— optional</span></label>
+            <input id="c-company" type="text" placeholder="Jaise: SR Auto Parts" maxlength="60">
+          </div>
+        </div>
+        <div class="hint">Scan karte hi number phone me save karne ka option aayega.</div>
+      </div>
+
+      <div class="error" id="error" role="alert"></div>
+      <button type="button" class="btn btn-gold" id="generate">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 14h3v3h-3zM21 14v.01M14 21v.01M18 18h3v3h-3z"/></svg>
+        QR Banao
+      </button>
+    </section>
+
+    <div class="preview-col">
+      <section class="qr-card" id="preview" aria-label="QR preview">
+        <div class="qr-name" id="qr-name">Tumhara Naam</div>
+        <p class="qr-sub" id="qr-sub">Details dalte hi QR yahan dikhega</p>
+        <div class="qr-box">
+          <div class="qr-empty" id="qr-empty">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 14h3v3h-3zM21 14v.01M14 21v.01M18 18h3v3h-3z"/></svg>
+            <p id="qr-empty-text">Naam aur UPI ID dalte hi<br>QR ban jayega</p>
+          </div>
+          <canvas id="qr-canvas" width="640" height="640" hidden aria-label="QR code"></canvas>
+        </div>
+        <div class="qr-amount" id="qr-amount"></div>
+        <p class="scan-line" id="scan-line">Scan karke pay karo — <b>PhonePe • GPay • Paytm • BHIM</b></p>
+      </section>
+
+      <div class="actions">
+        <button type="button" class="btn wide" id="download" disabled>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 20h16"/></svg>
+          QR Photo Download karo
+        </button>
+        <button type="button" class="btn" id="share" disabled>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="5.5" r="2.6"/><circle cx="18" cy="18.5" r="2.6"/><path d="m8.3 10.8 7.4-4M8.3 13.2l7.4 4"/></svg>
+          Share karo
+        </button>
+        <button type="button" class="btn" id="copy-btn" disabled>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          <span id="copy-label">UPI ID copy karo</span>
+        </button>
+        <a class="btn wide" id="open-link" href="#" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m0 0-5-5m5 5-5 5"/></svg>
+          <span id="open-label">UPI app me kholo</span>
+        </a>
+      </div>
+
+      <section class="note" id="pay-note" aria-label="Dhyan do">
+        <ul>
+          <li>QR share karne se pehle <b>dusre phone se ₹1 bhej kar test karo</b> aur apna naam check karo.</li>
+          <li>Paisa lene ke liye <b>OTP ya UPI PIN kabhi nahi</b> lagta — koi mange to fraud hai.</li>
+        </ul>
+      </section>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+  "use strict";
+  var mode = "upi";
+  var current = null;
+  var $ = function(id){ return document.getElementById(id); };
+  var els = {
+    name:$("name"), upi:$("upi"), bank:$("bank"), account:$("account"), ifsc:$("ifsc"),
+    amount:$("amount"), note:$("note"),
+    textInput:$("text-input"), linkInput:$("link-input"),
+    wifiSsid:$("wifi-ssid"), wifiPass:$("wifi-pass"), wifiSec:$("wifi-sec"),
+    phoneInput:$("phone-input"), waNumber:$("wa-number"), waMsg:$("wa-msg"),
+    emailAddr:$("email-addr"), emailSubject:$("email-subject"), emailBody:$("email-body"),
+    cName:$("c-name"), cPhone:$("c-phone"), cEmail:$("c-email"), cCompany:$("c-company"),
+    error:$("error"), generate:$("generate"),
+    qrName:$("qr-name"), qrSub:$("qr-sub"), qrEmpty:$("qr-empty"), qrEmptyText:$("qr-empty-text"),
+    qrCanvas:$("qr-canvas"), qrAmount:$("qr-amount"), preview:$("preview"), scanLine:$("scan-line"),
+    download:$("download"), share:$("share"), copyBtn:$("copy-btn"), copyLabel:$("copy-label"),
+    openLink:$("open-link"), openLabel:$("open-label"), payNote:$("pay-note"), toast:$("toast")
+  };
+  var typeBtns = Array.prototype.slice.call(document.querySelectorAll("#types [data-type]"));
+  var fieldGroups = Array.prototype.slice.call(document.querySelectorAll("[data-for]"));
+
+  var emptyText = {
+    upi:"Naam aur UPI ID dalte hi<br>QR ban jayega",
+    bank:"Naam aur bank details dalte hi<br>QR ban jayega",
+    text:"Text likhte hi<br>QR ban jayega",
+    link:"Link dalte hi<br>QR ban jayega",
+    wifi:"WiFi naam aur password dalte hi<br>QR ban jayega",
+    phone:"Number dalte hi<br>QR ban jayega",
+    whatsapp:"WhatsApp number dalte hi<br>QR ban jayega",
+    email:"Email dalte hi<br>QR ban jayega",
+    contact:"Naam aur number dalte hi<br>QR ban jayega"
+  };
+
+  var toastTimer = null;
+  function toast(msg){
+    els.toast.textContent = msg;
+    els.toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ els.toast.classList.remove("show"); }, 3200);
+  }
+  function showError(msg){ els.error.textContent = msg; els.error.classList.add("show"); }
+  function hideError(){ els.error.classList.remove("show"); }
+  function isPay(){ return mode === "upi" || mode === "bank"; }
+
+  function setMode(m){
+    mode = m;
+    typeBtns.forEach(function(b){ b.setAttribute("aria-selected", b.getAttribute("data-type") === m ? "true" : "false"); });
+    fieldGroups.forEach(function(g){
+      g.hidden = g.getAttribute("data-for").split(" ").indexOf(m) === -1;
+    });
+    els.qrEmptyText.innerHTML = emptyText[m];
+    els.payNote.hidden = !isPay();
+    els.scanLine.innerHTML = isPay()
+      ? "Scan karke pay karo — <b>PhonePe • GPay • Paytm • BHIM</b>"
+      : "Phone ke <b>camera se scan</b> karo";
+    hideError();
+    update(false);
+  }
+  typeBtns.forEach(function(b){
+    b.addEventListener("click", function(){ setMode(b.getAttribute("data-type")); });
+  });
+
+  /* 10-digit Indian number -> +91..., already-coded number waisa hi */
+  function normPhone(raw){
+    var s = raw.replace(/[\s\-()]/g, "");
+    if (!/^\+?\d{10,15}$/.test(s)) return null;
+    if (s.charAt(0) === "+") return s;
+    if (s.length === 10) return "+91" + s;
+    if (s.length === 11 && s.charAt(0) === "0") return "+91" + s.slice(1);
+    return "+" + s;
+  }
+  function wifiEscape(s){ return s.replace(/([\\;,":])/g, "\\$1"); }
+  function amountText(a){
+    return "₹" + a.toLocaleString("en-IN",{minimumFractionDigits: a % 1 ? 2 : 0});
+  }
+
+  function buildPayment(){
+    var name = els.name.value.trim();
+    var amountRaw = els.amount.value.trim();
+    var note = els.note.value.trim();
+    var amount = null;
+    if (amountRaw !== ""){
+      amount = Number(amountRaw);
+      if (!isFinite(amount) || amount <= 0) return { error:"Amount sahi dalo — 0 se zyada hona chahiye, ya khali chhod do." };
+      amount = Math.round(amount * 100) / 100;
+    }
+    if (!name) return { error:"Pehle apna naam dalo — ye naam QR par dikhega." };
+    var pa, sub;
+    if (mode === "upi"){
+      pa = els.upi.value.trim().toLowerCase().replace(/\s+/g,"");
+      if (!pa) return { error:"Apni UPI ID dalo — jaise 9876543210@paytm." };
+      if (!/^[a-z0-9._-]{2,}@[a-z][a-z0-9.-]{1,}$/.test(pa))
+        return { error:"UPI ID sahi nahi lag rahi. Format aisa hota hai: naam@bank — beech me @ zaroor hona chahiye." };
+      sub = pa;
+    } else {
+      var bank = els.bank.value;
+      var account = els.account.value.replace(/[\s-]/g,"");
+      var ifsc = els.ifsc.value.trim().toUpperCase().replace(/\s+/g,"");
+      if (!bank) return { error:"Pehle apna bank chuno." };
+      if (!/^\d{9,18}$/.test(account))
+        return { error:"Account number sahi dalo — sirf numbers, 9 se 18 digit ka hota hai." };
+      if (!/^[A-Z]{4}0[A-Z0-9]{6}$/.test(ifsc))
+        return { error:"IFSC code sahi dalo — 11 characters ka hota hai, jaise SBIN0001234 (5th character 0 hota hai)." };
+      pa = account + "@" + ifsc.toLowerCase() + ".ifsc.npci";
+      sub = bank + " • A/c •••" + account.slice(-4) + " • " + ifsc;
+    }
+    var params = ["pa=" + encodeURIComponent(pa), "pn=" + encodeURIComponent(name), "cu=INR"];
+    if (amount !== null) params.push("am=" + amount.toFixed(2));
+    if (note) params.push("tn=" + encodeURIComponent(note));
+    var link = "upi://pay?" + params.join("&");
+    return { data:{
+      title:name, sub:sub, qrText:link, amount:amount,
+      heading:"SCAN KARKE PAY KARO", footer:"PhonePe • GPay • Paytm • BHIM",
+      copyText:pa, copyLabel:"UPI ID copy karo", copyDone:"UPI ID copy ho gayi ✓",
+      openHref:link, openLabel:"UPI app me kholo",
+      shareText:name + " ko pay karne ke liye QR scan karo. UPI ID: " + pa
+    }};
+  }
+
+  function build(){
+    if (isPay()) return buildPayment();
+    var v;
+    if (mode === "text"){
+      v = els.textInput.value.trim();
+      if (!v) return { error:"Pehle text likho — wahi QR me jayega." };
+      return { data:{ title:"Text QR", sub:v.length > 60 ? v.slice(0,60) + "…" : v, qrText:v,
+        heading:"SCAN KARO", footer:"", copyText:v, copyLabel:"Text copy karo", copyDone:"Text copy ho gaya ✓",
+        shareText:v }};
+    }
+    if (mode === "link"){
+      v = els.linkInput.value.trim().replace(/\s+/g,"");
+      if (!v) return { error:"Pehle link dalo — jaise youtube.com/@theajeetbhai1" };
+      if (!/^[a-z][a-z0-9+.-]*:\/\//i.test(v)) v = "https://" + v;
+      var ok = false;
+      try { ok = new URL(v).hostname.indexOf(".") !== -1; } catch(e){ ok = false; }
+      if (!ok) return { error:"Link sahi nahi lag raha. Poora link dalo — jaise instagram.com/username" };
+      return { data:{ title:"Link QR", sub:v, qrText:v, heading:"SCAN KARKE KHOLO", footer:v,
+        copyText:v, copyLabel:"Link copy karo", copyDone:"Link copy ho gaya ✓",
+        openHref:v, openLabel:"Link kholo", shareText:v }};
+    }
+    if (mode === "wifi"){
+      var ssid = els.wifiSsid.value.trim();
+      var pass = els.wifiPass.value;
+      var sec = els.wifiSec.value;
+      if (!ssid) return { error:"WiFi ka naam (SSID) dalo." };
+      if (sec !== "nopass" && !pass) return { error:"WiFi password dalo, ya security me 'Password nahi hai' chuno." };
+      var qr = "WIFI:T:" + sec + ";S:" + wifiEscape(ssid) + ";";
+      if (sec !== "nopass") qr += "P:" + wifiEscape(pass) + ";";
+      qr += ";";
+      return { data:{ title:ssid, sub:"WiFi — scan karke jud jao", qrText:qr,
+        heading:"SCAN KARKE WIFI SE JUDO", footer:ssid,
+        copyText: sec === "nopass" ? ssid : pass,
+        copyLabel: sec === "nopass" ? "WiFi naam copy karo" : "WiFi password copy karo",
+        copyDone: sec === "nopass" ? "WiFi naam copy ho gaya ✓" : "WiFi password copy ho gaya ✓",
+        shareText:"WiFi: " + ssid + " — QR scan karke jud jao" }};
+    }
+    if (mode === "phone"){
+      var ph = normPhone(els.phoneInput.value);
+      if (!ph) return { error:"Phone number sahi dalo — 10 digit ka number, jaise 9876543210." };
+      return { data:{ title:ph, sub:"Call karne ke liye scan karo", qrText:"tel:" + ph,
+        heading:"SCAN KARKE CALL KARO", footer:ph,
+        copyText:ph, copyLabel:"Number copy karo", copyDone:"Number copy ho gaya ✓",
+        openHref:"tel:" + ph, openLabel:"Call karo", shareText:"Call karo: " + ph }};
+    }
+    if (mode === "whatsapp"){
+      var wa = normPhone(els.waNumber.value);
+      if (!wa) return { error:"WhatsApp number sahi dalo — 10 digit ka number, jaise 9876543210." };
+      var msg = els.waMsg.value.trim();
+      var waLink = "https://wa.me/" + wa.slice(1) + (msg ? "?text=" + encodeURIComponent(msg) : "");
+      return { data:{ title:"WhatsApp", sub:wa, qrText:waLink,
+        heading:"SCAN KARKE WHATSAPP KARO", footer:wa,
+        copyText:waLink, copyLabel:"WhatsApp link copy karo", copyDone:"WhatsApp link copy ho gaya ✓",
+        openHref:waLink, openLabel:"WhatsApp kholo", shareText:"WhatsApp par baat karo: " + waLink }};
+    }
+    if (mode === "email"){
+      var addr = els.emailAddr.value.trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(addr))
+        return { error:"Email sahi dalo — jaise naam@gmail.com" };
+      var subj = els.emailSubject.value.trim();
+      var body = els.emailBody.value.trim();
+      var qs = [];
+      if (subj) qs.push("subject=" + encodeURIComponent(subj));
+      if (body) qs.push("body=" + encodeURIComponent(body));
+      var mail = "mailto:" + addr + (qs.length ? "?" + qs.join("&") : "");
+      return { data:{ title:addr, sub:subj || "Email bhejne ke liye scan karo", qrText:mail,
+        heading:"SCAN KARKE EMAIL BHEJO", footer:addr,
+        copyText:addr, copyLabel:"Email copy karo", copyDone:"Email copy ho gaya ✓",
+        openHref:mail, openLabel:"Email bhejo", shareText:"Email: " + addr }};
+    }
+    if (mode === "contact"){
+      var cname = els.cName.value.trim();
+      var cphone = normPhone(els.cPhone.value);
+      var cemail = els.cEmail.value.trim();
+      var ccompany = els.cCompany.value.trim();
+      if (!cname) return { error:"Pehle naam dalo." };
+      if (!cphone) return { error:"Phone number sahi dalo — 10 digit ka number, jaise 9876543210." };
+      if (cemail && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(cemail))
+        return { error:"Email sahi dalo, ya khali chhod do." };
+      var vcard = "BEGIN:VCARD\r\nVERSION:3.0\r\nFN:" + cname + "\r\nTEL;TYPE=CELL:" + cphone + "\r\n";
+      if (cemail) vcard += "EMAIL:" + cemail + "\r\n";
+      if (ccompany) vcard += "ORG:" + ccompany + "\r\n";
+      vcard += "END:VCARD";
+      return { data:{ title:cname, sub:cphone + (ccompany ? " • " + ccompany : ""), qrText:vcard,
+        heading:"SCAN KARKE NUMBER SAVE KARO", footer:cphone,
+        copyText:cphone, copyLabel:"Number copy karo", copyDone:"Number copy ho gaya ✓",
+        openHref:"tel:" + cphone, openLabel:"Call karo",
+        shareText:cname + " — " + cphone }};
+    }
+    return { error:"Kuch galat ho gaya, dobara try karo." };
+  }
+
+  function drawQR(canvas, text, size){
+    var qr = qrcode(0, "M");
+    qr.addData(text);
+    qr.make();
+    var count = qr.getModuleCount();
+    var quiet = 2;
+    var cell = size / (count + quiet * 2);
+    canvas.width = size; canvas.height = size;
+    var ctx = canvas.getContext("2d");
+    ctx.fillStyle = "#ffffff"; ctx.fillRect(0,0,size,size);
+    ctx.fillStyle = "#000000";
+    for (var r = 0; r < count; r++){
+      for (var c = 0; c < count; c++){
+        if (qr.isDark(r,c)){
+          ctx.fillRect(Math.floor((c+quiet)*cell), Math.floor((r+quiet)*cell), Math.ceil(cell), Math.ceil(cell));
+        }
+      }
+    }
+  }
+
+  function setActionsEnabled(on){
+    [els.download, els.share, els.copyBtn].forEach(function(b){ b.disabled = !on; });
+  }
+
+  var lastDrawn = null;
+  function update(showErrors){
+    var res = build();
+    if (res.error || typeof qrcode !== "function"){
+      current = null;
+      lastDrawn = null;
+      els.qrCanvas.hidden = true;
+      els.qrEmpty.hidden = false;
+      els.qrName.textContent = isPay() ? (els.name.value.trim() || "Tumhara Naam") : "QR Preview";
+      els.qrSub.textContent = "Details dalte hi QR yahan dikhega";
+      els.qrAmount.classList.remove("show");
+      els.openLink.hidden = true;
+      setActionsEnabled(false);
+      if (showErrors) showError(typeof qrcode !== "function"
+        ? "QR banane wala hissa load nahi hua. Page band karke dobara kholo." : res.error);
+      else hideError();
+      return false;
+    }
+    var data = res.data;
+    if (data.qrText !== lastDrawn){
+      try {
+        drawQR(els.qrCanvas, data.qrText, 640);
+      } catch(e){
+        current = null;
+        lastDrawn = null;
+        els.qrCanvas.hidden = true;
+        els.qrEmpty.hidden = false;
+        setActionsEnabled(false);
+        els.openLink.hidden = true;
+        if (showErrors) showError("Ye bahut zyada lamba hai, QR me nahi aayega. Thoda chhota karo.");
+        return false;
+      }
+      lastDrawn = data.qrText;
+    }
+    hideError();
+    current = data;
+    els.qrName.textContent = data.title;
+    els.qrSub.textContent = data.sub;
+    els.qrCanvas.hidden = false;
+    els.qrEmpty.hidden = true;
+    if (data.amount !== null && data.amount !== undefined){
+      els.qrAmount.textContent = amountText(data.amount);
+      els.qrAmount.classList.add("show");
+    } else {
+      els.qrAmount.classList.remove("show");
+    }
+    els.copyLabel.textContent = data.copyLabel;
+    if (data.openHref){
+      els.openLink.href = data.openHref;
+      els.openLabel.textContent = data.openLabel;
+      els.openLink.hidden = false;
+      if (/^https?:/i.test(data.openHref)){ els.openLink.target = "_blank"; els.openLink.rel = "noopener"; }
+      else { els.openLink.removeAttribute("target"); els.openLink.removeAttribute("rel"); }
+    } else {
+      els.openLink.hidden = true;
+    }
+    setActionsEnabled(true);
+    return true;
+  }
+
+  var updateTimer = null;
+  function scheduleUpdate(){
+    clearTimeout(updateTimer);
+    updateTimer = setTimeout(function(){ update(false); }, 90);
+  }
+  [els.name, els.upi, els.account, els.ifsc, els.amount, els.note,
+   els.textInput, els.linkInput, els.wifiSsid, els.wifiPass,
+   els.phoneInput, els.waNumber, els.waMsg,
+   els.emailAddr, els.emailSubject, els.emailBody,
+   els.cName, els.cPhone, els.cEmail, els.cCompany]
+    .forEach(function(el){ el.addEventListener("input", scheduleUpdate); });
+  els.bank.addEventListener("change", function(){ update(false); });
+  els.wifiSec.addEventListener("change", function(){ update(false); });
+  els.ifsc.addEventListener("input", function(){ els.ifsc.value = els.ifsc.value.toUpperCase(); });
+
+  els.generate.addEventListener("click", function(){
+    if (update(true)){
+      els.preview.scrollIntoView({ behavior:"smooth", block:"center" });
+      toast(isPay()
+        ? "QR ban gaya ✓ Dusre phone se ₹1 test karke naam check karo"
+        : "QR ban gaya ✓ Scan karke check kar lo");
+    } else {
+      els.error.scrollIntoView({ behavior:"smooth", block:"center" });
+    }
+  });
+
+  function fitText(ctx, text, maxWidth, size, weight){
+    ctx.font = weight + " " + size + "px Poppins, sans-serif";
+    while (ctx.measureText(text).width > maxWidth && size > 20){
+      size -= 2;
+      ctx.font = weight + " " + size + "px Poppins, sans-serif";
+    }
+    return size;
+  }
+
+  function makePoster(){
+    var W = 1080, H = 1440;
+    var cv = document.createElement("canvas");
+    cv.width = W; cv.height = H;
+    var ctx = cv.getContext("2d");
+    var cs = getComputedStyle(document.documentElement);
+    var tv = function(n){ return cs.getPropertyValue(n).trim(); };
+    ctx.fillStyle = tv("--bg"); ctx.fillRect(0,0,W,H);
+    ctx.strokeStyle = tv("--accent"); ctx.lineWidth = 6;
+    ctx.strokeRect(28,28,W-56,H-56);
+    ctx.textAlign = "center";
+    ctx.fillStyle = tv("--accent-ink");
+    fitText(ctx, current.heading, W - 160, 40, "700");
+    ctx.fillText(current.heading, W/2, 140);
+    ctx.fillStyle = tv("--text");
+    fitText(ctx, current.title, W - 180, 64, "800");
+    ctx.fillText(current.title, W/2, 232);
+    ctx.fillStyle = tv("--muted");
+    fitText(ctx, current.sub, W - 180, 34, "500");
+    ctx.fillText(current.sub, W/2, 292);
+    var box = 760, bx = (W - box) / 2, by = 350;
+    ctx.fillStyle = "#ffffff";
+    ctx.beginPath();
+    if (ctx.roundRect) ctx.roundRect(bx, by, box, box, 36); else ctx.rect(bx, by, box, box);
+    ctx.fill();
+    var qrCv = document.createElement("canvas");
+    drawQR(qrCv, current.qrText, 700);
+    ctx.drawImage(qrCv, bx + 30, by + 30, box - 60, box - 60);
+    var y = by + box + 86;
+    if (current.amount !== null && current.amount !== undefined){
+      ctx.fillStyle = tv("--accent-ink");
+      ctx.font = "800 66px Poppins, sans-serif";
+      ctx.fillText(amountText(current.amount), W/2, y);
+      y += 66;
+    }
+    if (current.footer){
+      ctx.fillStyle = tv("--muted");
+      fitText(ctx, current.footer, W - 180, 34, "500");
+      ctx.fillText(current.footer, W/2, y);
+    }
+    return cv;
+  }
+  function posterBlob(cb){ makePoster().toBlob(function(blob){ cb(blob); }, "image/png"); }
+
+  els.download.addEventListener("click", function(){
+    if (!current) return;
+    posterBlob(function(blob){
+      if (!blob){ toast("Download nahi ho paya — Share karke bhej do"); return; }
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement("a");
+      a.href = url;
+      a.download = "mera-qr.png";
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(function(){ URL.revokeObjectURL(url); }, 4000);
+      toast("QR photo download ho gayi ✓ Gallery / Downloads me dekho");
+    });
+  });
+
+  function copyText(text, msg){
+    function done(){ toast(msg); }
+    function fallback(){
+      var ta = document.createElement("textarea");
+      ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); done(); }
+      catch(e){ toast("Copy nahi hua — " + text); }
+      ta.remove();
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, fallback);
+    } else fallback();
+  }
+
+  els.share.addEventListener("click", function(){
+    if (!current) return;
+    posterBlob(function(blob){
+      var file = blob ? new File([blob], "mera-qr.png", { type:"image/png" }) : null;
+      if (file && navigator.canShare && navigator.canShare({ files:[file] })){
+        navigator.share({ files:[file], title:"Mera QR", text: current.shareText }).catch(function(){});
+      } else if (navigator.share){
+        navigator.share({ title:"Mera QR", text: current.shareText }).catch(function(){});
+      } else {
+        copyText(current.copyText, "Share nahi khula — copy ho gaya, paste karke bhej do");
+      }
+    });
+  });
+
+  els.copyBtn.addEventListener("click", function(){
+    if (current) copyText(current.copyText, current.copyDone);
+  });
+
+  setMode("upi");
+})();
+</script>
+<script>
+(function(){
+  "use strict";
+  var btns = Array.prototype.slice.call(document.querySelectorAll("[data-theme-btn]"));
+  btns.forEach(function(b){
+    b.addEventListener("click", function(){
+      document.documentElement.setAttribute("data-theme", b.getAttribute("data-theme-btn"));
+      btns.forEach(function(x){ x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+    });
+  });
+})();
+</script>
+</body>
+</html>
