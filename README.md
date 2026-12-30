@@ -19,6 +19,7 @@ All-in-one QR generator — simple, smooth, liquid-glass design. Phone aur compu
 | Contact | Naam, number, email wala contact card |
 
 - QR download, share aur copy — teeno option
+- Liquid-glass themes (Sunehra, Neela, Gulabi, Hara, Safed) aur QR scan animation
 - Liquid-glass UI, phone par auto-adjust, halka aur smooth
 - Koi login nahi, koi app install nahi
 
@@ -38,3 +39,8 @@ All-in-one QR generator — simple, smooth, liquid-glass design. Phone aur compu
 ## Tech
 
 Ek hi file — `index.html` (HTML + CSS + JavaScript). Koi build, koi server nahi chahiye.
+
+## Open Source / License
+
+Ye project open source hai — [MIT License](LICENSE) ke under. Credit: Theajeetbhai.
+Code dekho, seekho, apna version banao — bas credit aur license saath rakho.
